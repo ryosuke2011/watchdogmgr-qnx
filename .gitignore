@@ -1,0 +1,5 @@
+# QNX binaries produced by make (regenerable)
+/build/
+
+__pycache__/
+*.pyc

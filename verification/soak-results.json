@@ -1,0 +1,52 @@
+{
+  "777001": {
+    "spawned": 512,
+    "hangers": 186,
+    "miss_events": 186,
+    "missed_detections": 0,
+    "false_detections": 0,
+    "duplicate_misses": 0,
+    "stats": {
+      "registered": 512,
+      "feeds": 8087,
+      "misses": 186,
+      "vanished": 512,
+      "worst_detect_us": 5985,
+      "active": 0
+    },
+    "latency_us": {
+      "n": 186,
+      "min": 7,
+      "p50": 2744,
+      "p95": 4851,
+      "p99": 4989,
+      "max": 5985,
+      "mean": 2701
+    }
+  },
+  "424242": {
+    "spawned": 512,
+    "hangers": 175,
+    "miss_events": 175,
+    "missed_detections": 0,
+    "false_detections": 0,
+    "duplicate_misses": 0,
+    "stats": {
+      "registered": 512,
+      "feeds": 8573,
+      "misses": 175,
+      "vanished": 512,
+      "worst_detect_us": 5010,
+      "active": 0
+    },
+    "latency_us": {
+      "n": 175,
+      "min": 273,
+      "p50": 2774,
+      "p95": 4843,
+      "p99": 4974,
+      "max": 5010,
+      "mean": 2750
+    }
+  }
+}

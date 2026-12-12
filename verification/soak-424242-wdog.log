@@ -1,0 +1,1202 @@
+
+wdog: supervising at /dev/wdog (tick 5 ms)
+wdog: REGISTER pid=6873108 budget=300 ms
+wdog: REGISTER pid=6873109 budget=500 ms
+wdog: DEPARTED pid=6873108 (close path; was in good standing)
+wdog: REGISTER pid=6877204 budget=300 ms
+wdog: REGISTER pid=6877206 budget=500 ms
+wdog: DEPARTED pid=6877204 (close path; was in good standing)
+wdog: MISS pid=6877206 budget=500 ms detect_latency=693 us
+wdog: DEPARTED pid=6873109 (close path; was in good standing)
+wdog: REGISTER pid=6881300 budget=200 ms
+wdog: REGISTER pid=6885397 budget=200 ms
+wdog: DEPARTED pid=6877206 (close path; was in good standing)
+wdog: REGISTER pid=6889494 budget=300 ms
+wdog: DEPARTED pid=6881300 (close path; was in good standing)
+wdog: REGISTER pid=6893588 budget=200 ms
+wdog: MISS pid=6893588 budget=200 ms detect_latency=2914 us
+wdog: REGISTER pid=6893591 budget=500 ms
+wdog: DEPARTED pid=6889494 (close path; was in good standing)
+wdog: DEPARTED pid=6893588 (close path; was in good standing)
+wdog: REGISTER pid=6901780 budget=200 ms
+wdog: DEPARTED pid=6885397 (close path; was in good standing)
+wdog: REGISTER pid=6905877 budget=200 ms
+wdog: DEPARTED pid=6893591 (close path; was in good standing)
+wdog: REGISTER pid=6909974 budget=200 ms
+wdog: DEPARTED pid=6901780 (close path; was in good standing)
+wdog: MISS pid=6909974 budget=200 ms detect_latency=3978 us
+wdog: DEPARTED pid=6905877 (close path; was in good standing)
+wdog: REGISTER pid=6918164 budget=300 ms
+wdog: DEPARTED pid=6909974 (close path; was in good standing)
+wdog: MISS pid=6918164 budget=300 ms detect_latency=742 us
+wdog: REGISTER pid=6922261 budget=300 ms
+wdog: REGISTER pid=6922262 budget=500 ms
+wdog: DEPARTED pid=6918164 (close path; was in good standing)
+wdog: REGISTER pid=6926356 budget=300 ms
+wdog: REGISTER pid=6926359 budget=300 ms
+wdog: DEPARTED pid=6922261 (close path; was in good standing)
+wdog: DEPARTED pid=6922262 (close path; was in good standing)
+wdog: REGISTER pid=6934549 budget=500 ms
+wdog: DEPARTED pid=6926356 (close path; was in good standing)
+wdog: DEPARTED pid=6926359 (close path; was in good standing)
+wdog: REGISTER pid=6942740 budget=500 ms
+wdog: DEPARTED pid=6934549 (close path; was in good standing)
+wdog: MISS pid=6942740 budget=500 ms detect_latency=2698 us
+wdog: REGISTER pid=6946837 budget=200 ms
+wdog: REGISTER pid=6946838 budget=500 ms
+wdog: DEPARTED pid=6942740 (close path; was in good standing)
+wdog: REGISTER pid=6950932 budget=200 ms
+wdog: REGISTER pid=6950935 budget=500 ms
+wdog: DEPARTED pid=6946838 (close path; was in good standing)
+wdog: REGISTER pid=6955030 budget=300 ms
+wdog: DEPARTED pid=6946837 (close path; was in good standing)
+wdog: REGISTER pid=6959125 budget=200 ms
+wdog: DEPARTED pid=6950935 (close path; was in good standing)
+wdog: MISS pid=6959125 budget=200 ms detect_latency=2851 us
+wdog: REGISTER pid=6963223 budget=200 ms
+wdog: DEPARTED pid=6950932 (close path; was in good standing)
+wdog: REGISTER pid=6967316 budget=300 ms
+wdog: DEPARTED pid=6955030 (close path; was in good standing)
+wdog: DEPARTED pid=6959125 (close path; was in good standing)
+wdog: DEPARTED pid=6963223 (close path; was in good standing)
+wdog: REGISTER pid=6979605 budget=500 ms
+wdog: REGISTER pid=6979606 budget=200 ms
+wdog: REGISTER pid=6979607 budget=300 ms
+wdog: DEPARTED pid=6979606 (close path; was in good standing)
+wdog: DEPARTED pid=6967316 (close path; was in good standing)
+wdog: REGISTER pid=6987796 budget=200 ms
+wdog: DEPARTED pid=6979605 (close path; was in good standing)
+wdog: REGISTER pid=6991893 budget=300 ms
+wdog: MISS pid=6991893 budget=300 ms detect_latency=1930 us
+wdog: DEPARTED pid=6987796 (close path; was in good standing)
+wdog: REGISTER pid=6995988 budget=500 ms
+wdog: MISS pid=6995988 budget=500 ms detect_latency=2799 us
+wdog: REGISTER pid=6995990 budget=200 ms
+wdog: DEPARTED pid=6991893 (close path; was in good standing)
+wdog: MISS pid=6995990 budget=200 ms detect_latency=1867 us
+wdog: DEPARTED pid=6979607 (close path; was in good standing)
+wdog: REGISTER pid=7004181 budget=300 ms
+wdog: DEPARTED pid=6995988 (close path; was in good standing)
+wdog: MISS pid=7004181 budget=300 ms detect_latency=701 us
+wdog: DEPARTED pid=6995990 (close path; was in good standing)
+wdog: REGISTER pid=7012372 budget=300 ms
+wdog: DEPARTED pid=7004181 (close path; was in good standing)
+wdog: REGISTER pid=7016469 budget=200 ms
+wdog: MISS pid=7016469 budget=200 ms detect_latency=1747 us
+wdog: REGISTER pid=7016470 budget=300 ms
+wdog: DEPARTED pid=7016469 (close path; was in good standing)
+wdog: REGISTER pid=7020565 budget=500 ms
+wdog: REGISTER pid=7020567 budget=300 ms
+wdog: DEPARTED pid=7012372 (close path; was in good standing)
+wdog: REGISTER pid=7020568 budget=300 ms
+wdog: MISS pid=7020568 budget=300 ms detect_latency=895 us
+wdog: DEPARTED pid=7016470 (close path; was in good standing)
+wdog: REGISTER pid=7028756 budget=500 ms
+wdog: DEPARTED pid=7020565 (close path; was in good standing)
+wdog: DEPARTED pid=7020568 (close path; was in good standing)
+wdog: DEPARTED pid=7020567 (close path; was in good standing)
+wdog: REGISTER pid=7041045 budget=500 ms
+wdog: DEPARTED pid=7028756 (close path; was in good standing)
+wdog: REGISTER pid=7045140 budget=300 ms
+wdog: REGISTER pid=7045142 budget=300 ms
+wdog: MISS pid=7045142 budget=300 ms detect_latency=1940 us
+wdog: REGISTER pid=7045143 budget=300 ms
+wdog: REGISTER pid=7045144 budget=500 ms
+wdog: DEPARTED pid=7041045 (close path; was in good standing)
+wdog: DEPARTED pid=7045142 (close path; was in good standing)
+wdog: REGISTER pid=7053333 budget=200 ms
+wdog: DEPARTED pid=7045143 (close path; was in good standing)
+wdog: DEPARTED pid=7045140 (close path; was in good standing)
+wdog: REGISTER pid=7061524 budget=500 ms
+wdog: DEPARTED pid=7045144 (close path; was in good standing)
+wdog: DEPARTED pid=7053333 (close path; was in good standing)
+wdog: REGISTER pid=7069717 budget=500 ms
+wdog: MISS pid=7069717 budget=500 ms detect_latency=3243 us
+wdog: REGISTER pid=7069718 budget=500 ms
+wdog: REGISTER pid=7069719 budget=300 ms
+wdog: DEPARTED pid=7069717 (close path; was in good standing)
+wdog: REGISTER pid=7073813 budget=500 ms
+wdog: REGISTER pid=7073816 budget=200 ms
+wdog: DEPARTED pid=7061524 (close path; was in good standing)
+wdog: REGISTER pid=7077908 budget=200 ms
+wdog: DEPARTED pid=7069718 (close path; was in good standing)
+wdog: REGISTER pid=7082006 budget=200 ms
+wdog: DEPARTED pid=7069719 (close path; was in good standing)
+wdog: DEPARTED pid=7073813 (close path; was in good standing)
+wdog: DEPARTED pid=7077908 (close path; was in good standing)
+wdog: REGISTER pid=7094292 budget=200 ms
+wdog: REGISTER pid=7094293 budget=500 ms
+wdog: DEPARTED pid=7094292 (close path; was in good standing)
+wdog: DEPARTED pid=7073816 (close path; was in good standing)
+wdog: MISS pid=7094293 budget=500 ms detect_latency=3908 us
+wdog: REGISTER pid=7102484 budget=500 ms
+wdog: DEPARTED pid=7082006 (close path; was in good standing)
+wdog: MISS pid=7102484 budget=500 ms detect_latency=2816 us
+wdog: DEPARTED pid=7094293 (close path; was in good standing)
+wdog: REGISTER pid=7106582 budget=300 ms
+wdog: MISS pid=7106582 budget=300 ms detect_latency=909 us
+wdog: REGISTER pid=7110677 budget=300 ms
+wdog: DEPARTED pid=7102484 (close path; was in good standing)
+wdog: DEPARTED pid=7106582 (close path; was in good standing)
+wdog: REGISTER pid=7118868 budget=300 ms
+wdog: REGISTER pid=7118870 budget=500 ms
+wdog: MISS pid=7118870 budget=500 ms detect_latency=4092 us
+wdog: REGISTER pid=7118871 budget=500 ms
+wdog: DEPARTED pid=7118868 (close path; was in good standing)
+wdog: DEPARTED pid=7118870 (close path; was in good standing)
+wdog: REGISTER pid=7127060 budget=500 ms
+wdog: DEPARTED pid=7110677 (close path; was in good standing)
+wdog: REGISTER pid=7131157 budget=300 ms
+wdog: REGISTER pid=7131158 budget=300 ms
+wdog: DEPARTED pid=7118871 (close path; was in good standing)
+wdog: DEPARTED pid=7127060 (close path; was in good standing)
+wdog: DEPARTED pid=7131157 (close path; was in good standing)
+wdog: REGISTER pid=7143444 budget=500 ms
+wdog: REGISTER pid=7143445 budget=200 ms
+wdog: MISS pid=7143445 budget=200 ms detect_latency=3537 us
+wdog: REGISTER pid=7143447 budget=200 ms
+wdog: DEPARTED pid=7143445 (close path; was in good standing)
+wdog: DEPARTED pid=7143444 (close path; was in good standing)
+wdog: REGISTER pid=7151636 budget=300 ms
+wdog: DEPARTED pid=7131158 (close path; was in good standing)
+wdog: REGISTER pid=7155733 budget=300 ms
+wdog: REGISTER pid=7155734 budget=500 ms
+wdog: MISS pid=7155734 budget=500 ms detect_latency=4787 us
+wdog: DEPARTED pid=7143447 (close path; was in good standing)
+wdog: REGISTER pid=7159831 budget=500 ms
+wdog: DEPARTED pid=7155733 (close path; was in good standing)
+wdog: MISS pid=7159831 budget=500 ms detect_latency=3805 us
+wdog: REGISTER pid=7163925 budget=500 ms
+wdog: DEPARTED pid=7155734 (close path; was in good standing)
+wdog: DEPARTED pid=7151636 (close path; was in good standing)
+wdog: REGISTER pid=7172116 budget=500 ms
+wdog: REGISTER pid=7172118 budget=300 ms
+wdog: DEPARTED pid=7159831 (close path; was in good standing)
+wdog: MISS pid=7172118 budget=300 ms detect_latency=3961 us
+wdog: REGISTER pid=7176215 budget=200 ms
+wdog: REGISTER pid=7176216 budget=200 ms
+wdog: MISS pid=7176216 budget=200 ms detect_latency=3855 us
+wdog: DEPARTED pid=7172118 (close path; was in good standing)
+wdog: REGISTER pid=7180310 budget=500 ms
+wdog: DEPARTED pid=7163925 (close path; was in good standing)
+wdog: DEPARTED pid=7176216 (close path; was in good standing)
+wdog: MISS pid=7180310 budget=500 ms detect_latency=2804 us
+wdog: REGISTER pid=7188501 budget=500 ms
+wdog: DEPARTED pid=7172116 (close path; was in good standing)
+wdog: MISS pid=7188501 budget=500 ms detect_latency=3897 us
+wdog: DEPARTED pid=7180310 (close path; was in good standing)
+wdog: REGISTER pid=7196692 budget=500 ms
+wdog: DEPARTED pid=7188501 (close path; was in good standing)
+wdog: DEPARTED pid=7176215 (close path; was in good standing)
+wdog: REGISTER pid=7204885 budget=200 ms
+wdog: REGISTER pid=7204886 budget=200 ms
+wdog: DEPARTED pid=7196692 (close path; was in good standing)
+wdog: REGISTER pid=7208980 budget=300 ms
+wdog: REGISTER pid=7208983 budget=300 ms
+wdog: DEPARTED pid=7204885 (close path; was in good standing)
+wdog: MISS pid=7208983 budget=300 ms detect_latency=4856 us
+wdog: REGISTER pid=7213077 budget=200 ms
+wdog: DEPARTED pid=7208983 (close path; was in good standing)
+wdog: MISS pid=7213077 budget=200 ms detect_latency=1823 us
+wdog: DEPARTED pid=7208980 (close path; was in good standing)
+wdog: DEPARTED pid=7204886 (close path; was in good standing)
+wdog: REGISTER pid=7221268 budget=500 ms
+wdog: DEPARTED pid=7213077 (close path; was in good standing)
+wdog: REGISTER pid=7229461 budget=200 ms
+wdog: DEPARTED pid=7221268 (close path; was in good standing)
+wdog: REGISTER pid=7233556 budget=300 ms
+wdog: MISS pid=7233556 budget=300 ms detect_latency=750 us
+wdog: REGISTER pid=7233558 budget=200 ms
+wdog: DEPARTED pid=7229461 (close path; was in good standing)
+wdog: REGISTER pid=7237653 budget=500 ms
+wdog: DEPARTED pid=7233556 (close path; was in good standing)
+wdog: REGISTER pid=7241748 budget=500 ms
+wdog: DEPARTED pid=7233558 (close path; was in good standing)
+wdog: REGISTER pid=7245846 budget=200 ms
+wdog: REGISTER pid=7245847 budget=200 ms
+wdog: REGISTER pid=7245848 budget=500 ms
+wdog: DEPARTED pid=7237653 (close path; was in good standing)
+wdog: DEPARTED pid=7241748 (close path; was in good standing)
+wdog: DEPARTED pid=7245846 (close path; was in good standing)
+wdog: DEPARTED pid=7245847 (close path; was in good standing)
+wdog: MISS pid=7245848 budget=500 ms detect_latency=1816 us
+wdog: REGISTER pid=7262228 budget=500 ms
+wdog: DEPARTED pid=7245848 (close path; was in good standing)
+wdog: MISS pid=7262228 budget=500 ms detect_latency=747 us
+wdog: REGISTER pid=7266325 budget=300 ms
+wdog: DEPARTED pid=7262228 (close path; was in good standing)
+wdog: REGISTER pid=7270420 budget=300 ms
+wdog: REGISTER pid=7270422 budget=500 ms
+wdog: MISS pid=7270422 budget=500 ms detect_latency=1858 us
+wdog: DEPARTED pid=7270420 (close path; was in good standing)
+wdog: REGISTER pid=7274516 budget=300 ms
+wdog: DEPARTED pid=7266325 (close path; was in good standing)
+wdog: DEPARTED pid=7270422 (close path; was in good standing)
+wdog: REGISTER pid=7282709 budget=500 ms
+wdog: MISS pid=7282709 budget=500 ms detect_latency=4789 us
+wdog: REGISTER pid=7282710 budget=200 ms
+wdog: DEPARTED pid=7274516 (close path; was in good standing)
+wdog: DEPARTED pid=7282709 (close path; was in good standing)
+wdog: REGISTER pid=7290900 budget=300 ms
+wdog: MISS pid=7290900 budget=300 ms detect_latency=2782 us
+wdog: REGISTER pid=7290901 budget=200 ms
+wdog: REGISTER pid=7290903 budget=500 ms
+wdog: DEPARTED pid=7282710 (close path; was in good standing)
+wdog: DEPARTED pid=7290900 (close path; was in good standing)
+wdog: REGISTER pid=7299092 budget=200 ms
+wdog: DEPARTED pid=7290901 (close path; was in good standing)
+wdog: REGISTER pid=7303189 budget=300 ms
+wdog: DEPARTED pid=7290903 (close path; was in good standing)
+wdog: DEPARTED pid=7299092 (close path; was in good standing)
+wdog: REGISTER pid=7311380 budget=200 ms
+wdog: REGISTER pid=7311382 budget=500 ms
+wdog: REGISTER pid=7311383 budget=200 ms
+wdog: MISS pid=7311383 budget=200 ms detect_latency=835 us
+wdog: DEPARTED pid=7303189 (close path; was in good standing)
+wdog: REGISTER pid=7315477 budget=200 ms
+wdog: DEPARTED pid=7311382 (close path; was in good standing)
+wdog: DEPARTED pid=7311383 (close path; was in good standing)
+wdog: REGISTER pid=7319574 budget=200 ms
+wdog: DEPARTED pid=7311380 (close path; was in good standing)
+wdog: REGISTER pid=7327764 budget=200 ms
+wdog: DEPARTED pid=7315477 (close path; was in good standing)
+wdog: REGISTER pid=7331861 budget=200 ms
+wdog: DEPARTED pid=7327764 (close path; was in good standing)
+wdog: DEPARTED pid=7319574 (close path; was in good standing)
+wdog: REGISTER pid=7340052 budget=200 ms
+wdog: MISS pid=7340052 budget=200 ms detect_latency=1964 us
+wdog: REGISTER pid=7340054 budget=200 ms
+wdog: DEPARTED pid=7340052 (close path; was in good standing)
+wdog: DEPARTED pid=7331861 (close path; was in good standing)
+wdog: REGISTER pid=7348244 budget=300 ms
+wdog: REGISTER pid=7348245 budget=300 ms
+wdog: MISS pid=7348245 budget=300 ms detect_latency=3870 us
+wdog: DEPARTED pid=7340054 (close path; was in good standing)
+wdog: REGISTER pid=7352342 budget=500 ms
+wdog: DEPARTED pid=7348245 (close path; was in good standing)
+wdog: MISS pid=7352342 budget=500 ms detect_latency=809 us
+wdog: REGISTER pid=7356437 budget=300 ms
+wdog: DEPARTED pid=7348244 (close path; was in good standing)
+wdog: REGISTER pid=7360532 budget=500 ms
+wdog: DEPARTED pid=7352342 (close path; was in good standing)
+wdog: MISS pid=7360532 budget=500 ms detect_latency=1755 us
+wdog: REGISTER pid=7364630 budget=500 ms
+wdog: DEPARTED pid=7356437 (close path; was in good standing)
+wdog: MISS pid=7364630 budget=500 ms detect_latency=846 us
+wdog: REGISTER pid=7368725 budget=500 ms
+wdog: DEPARTED pid=7360532 (close path; was in good standing)
+wdog: REGISTER pid=7372820 budget=200 ms
+wdog: DEPARTED pid=7364630 (close path; was in good standing)
+wdog: DEPARTED pid=7368725 (close path; was in good standing)
+wdog: MISS pid=7372820 budget=200 ms detect_latency=3844 us
+wdog: REGISTER pid=7381013 budget=300 ms
+wdog: REGISTER pid=7381014 budget=200 ms
+wdog: DEPARTED pid=7372820 (close path; was in good standing)
+wdog: MISS pid=7381014 budget=200 ms detect_latency=2745 us
+wdog: REGISTER pid=7385108 budget=500 ms
+wdog: DEPARTED pid=7381014 (close path; was in good standing)
+wdog: REGISTER pid=7389206 budget=300 ms
+wdog: DEPARTED pid=7381013 (close path; was in good standing)
+wdog: REGISTER pid=7393301 budget=300 ms
+wdog: DEPARTED pid=7385108 (close path; was in good standing)
+wdog: MISS pid=7393301 budget=300 ms detect_latency=3867 us
+wdog: REGISTER pid=7397396 budget=200 ms
+wdog: DEPARTED pid=7393301 (close path; was in good standing)
+wdog: REGISTER pid=7401493 budget=200 ms
+wdog: DEPARTED pid=7389206 (close path; was in good standing)
+wdog: DEPARTED pid=7397396 (close path; was in good standing)
+wdog: REGISTER pid=7409684 budget=200 ms
+wdog: REGISTER pid=7409686 budget=300 ms
+wdog: MISS pid=7409686 budget=300 ms detect_latency=2761 us
+wdog: DEPARTED pid=7409684 (close path; was in good standing)
+wdog: REGISTER pid=7413780 budget=200 ms
+wdog: DEPARTED pid=7409686 (close path; was in good standing)
+wdog: DEPARTED pid=7401493 (close path; was in good standing)
+wdog: REGISTER pid=7421973 budget=200 ms
+wdog: REGISTER pid=7421974 budget=500 ms
+wdog: REGISTER pid=7421975 budget=200 ms
+wdog: REGISTER pid=7421976 budget=200 ms
+wdog: MISS pid=7421976 budget=200 ms detect_latency=3765 us
+wdog: REGISTER pid=7421977 budget=300 ms
+wdog: DEPARTED pid=7421975 (close path; was in good standing)
+wdog: DEPARTED pid=7413780 (close path; was in good standing)
+wdog: MISS pid=7421977 budget=300 ms detect_latency=4957 us
+wdog: DEPARTED pid=7421973 (close path; was in good standing)
+wdog: REGISTER pid=7434260 budget=200 ms
+wdog: DEPARTED pid=7421976 (close path; was in good standing)
+wdog: DEPARTED pid=7421977 (close path; was in good standing)
+wdog: REGISTER pid=7442453 budget=200 ms
+wdog: DEPARTED pid=7421974 (close path; was in good standing)
+wdog: REGISTER pid=7446550 budget=300 ms
+wdog: DEPARTED pid=7434260 (close path; was in good standing)
+wdog: REGISTER pid=7450644 budget=300 ms
+wdog: MISS pid=7450644 budget=300 ms detect_latency=3923 us
+wdog: REGISTER pid=7450647 budget=500 ms
+wdog: DEPARTED pid=7450644 (close path; was in good standing)
+wdog: REGISTER pid=7454740 budget=300 ms
+wdog: DEPARTED pid=7442453 (close path; was in good standing)
+wdog: MISS pid=7454740 budget=300 ms detect_latency=2774 us
+wdog: DEPARTED pid=7450647 (close path; was in good standing)
+wdog: REGISTER pid=7462933 budget=200 ms
+wdog: DEPARTED pid=7454740 (close path; was in good standing)
+wdog: DEPARTED pid=7446550 (close path; was in good standing)
+wdog: REGISTER pid=7471124 budget=300 ms
+wdog: REGISTER pid=7471126 budget=300 ms
+wdog: DEPARTED pid=7471124 (close path; was in good standing)
+wdog: REGISTER pid=7475220 budget=200 ms
+wdog: MISS pid=7475220 budget=200 ms detect_latency=3968 us
+wdog: DEPARTED pid=7471126 (close path; was in good standing)
+wdog: REGISTER pid=7479318 budget=300 ms
+wdog: DEPARTED pid=7475220 (close path; was in good standing)
+wdog: MISS pid=7479318 budget=300 ms detect_latency=1791 us
+wdog: DEPARTED pid=7462933 (close path; was in good standing)
+wdog: REGISTER pid=7487508 budget=500 ms
+wdog: DEPARTED pid=7479318 (close path; was in good standing)
+wdog: REGISTER pid=7491605 budget=200 ms
+wdog: REGISTER pid=7491606 budget=500 ms
+wdog: MISS pid=7491606 budget=500 ms detect_latency=853 us
+wdog: DEPARTED pid=7487508 (close path; was in good standing)
+wdog: REGISTER pid=7491607 budget=500 ms
+wdog: REGISTER pid=7495700 budget=200 ms
+wdog: DEPARTED pid=7491605 (close path; was in good standing)
+wdog: DEPARTED pid=7491606 (close path; was in good standing)
+wdog: REGISTER pid=7503893 budget=500 ms
+wdog: REGISTER pid=7503894 budget=500 ms
+wdog: DEPARTED pid=7491607 (close path; was in good standing)
+wdog: REGISTER pid=7507991 budget=300 ms
+wdog: DEPARTED pid=7495700 (close path; was in good standing)
+wdog: REGISTER pid=7512084 budget=500 ms
+wdog: DEPARTED pid=7503893 (close path; was in good standing)
+wdog: DEPARTED pid=7507991 (close path; was in good standing)
+wdog: REGISTER pid=7520277 budget=300 ms
+wdog: REGISTER pid=7520279 budget=500 ms
+wdog: DEPARTED pid=7503894 (close path; was in good standing)
+wdog: MISS pid=7520279 budget=500 ms detect_latency=3943 us
+wdog: REGISTER pid=7524374 budget=200 ms
+wdog: DEPARTED pid=7512084 (close path; was in good standing)
+wdog: MISS pid=7524374 budget=200 ms detect_latency=850 us
+wdog: REGISTER pid=7528468 budget=500 ms
+wdog: DEPARTED pid=7524374 (close path; was in good standing)
+wdog: DEPARTED pid=7520279 (close path; was in good standing)
+wdog: DEPARTED pid=7520277 (close path; was in good standing)
+wdog: REGISTER pid=7540757 budget=200 ms
+wdog: REGISTER pid=7540758 budget=300 ms
+wdog: DEPARTED pid=7528468 (close path; was in good standing)
+wdog: REGISTER pid=7544852 budget=500 ms
+wdog: DEPARTED pid=7540757 (close path; was in good standing)
+wdog: DEPARTED pid=7540758 (close path; was in good standing)
+wdog: REGISTER pid=7548949 budget=500 ms
+wdog: REGISTER pid=7553046 budget=200 ms
+wdog: DEPARTED pid=7544852 (close path; was in good standing)
+wdog: DEPARTED pid=7548949 (close path; was in good standing)
+wdog: REGISTER pid=7557140 budget=300 ms
+wdog: REGISTER pid=7561237 budget=200 ms
+wdog: DEPARTED pid=7553046 (close path; was in good standing)
+wdog: DEPARTED pid=7557140 (close path; was in good standing)
+wdog: REGISTER pid=7569428 budget=200 ms
+wdog: DEPARTED pid=7561237 (close path; was in good standing)
+wdog: REGISTER pid=7573525 budget=500 ms
+wdog: REGISTER pid=7573526 budget=300 ms
+wdog: MISS pid=7573526 budget=300 ms detect_latency=1933 us
+wdog: DEPARTED pid=7573525 (close path; was in good standing)
+wdog: REGISTER pid=7577621 budget=500 ms
+wdog: DEPARTED pid=7569428 (close path; was in good standing)
+wdog: DEPARTED pid=7573526 (close path; was in good standing)
+wdog: MISS pid=7577621 budget=500 ms detect_latency=920 us
+wdog: REGISTER pid=7585812 budget=200 ms
+wdog: DEPARTED pid=7577621 (close path; was in good standing)
+wdog: REGISTER pid=7589909 budget=200 ms
+wdog: DEPARTED pid=7585812 (close path; was in good standing)
+wdog: REGISTER pid=7594004 budget=500 ms
+wdog: REGISTER pid=7594006 budget=300 ms
+wdog: DEPARTED pid=7589909 (close path; was in good standing)
+wdog: MISS pid=7594006 budget=300 ms detect_latency=1834 us
+wdog: REGISTER pid=7598101 budget=300 ms
+wdog: DEPARTED pid=7594006 (close path; was in good standing)
+wdog: REGISTER pid=7602198 budget=500 ms
+wdog: DEPARTED pid=7598101 (close path; was in good standing)
+wdog: MISS pid=7602198 budget=500 ms detect_latency=2983 us
+wdog: REGISTER pid=7606293 budget=200 ms
+wdog: DEPARTED pid=7594004 (close path; was in good standing)
+wdog: MISS pid=7606293 budget=200 ms detect_latency=2802 us
+wdog: REGISTER pid=7610388 budget=300 ms
+wdog: DEPARTED pid=7602198 (close path; was in good standing)
+wdog: DEPARTED pid=7606293 (close path; was in good standing)
+wdog: MISS pid=7610388 budget=300 ms detect_latency=886 us
+wdog: REGISTER pid=7618581 budget=200 ms
+wdog: MISS pid=7618581 budget=200 ms detect_latency=2756 us
+wdog: REGISTER pid=7618582 budget=200 ms
+wdog: DEPARTED pid=7610388 (close path; was in good standing)
+wdog: DEPARTED pid=7618581 (close path; was in good standing)
+wdog: MISS pid=7618582 budget=200 ms detect_latency=530 us
+wdog: REGISTER pid=7626772 budget=200 ms
+wdog: DEPARTED pid=7618582 (close path; was in good standing)
+wdog: REGISTER pid=7630869 budget=300 ms
+wdog: REGISTER pid=7630870 budget=200 ms
+wdog: MISS pid=7630870 budget=200 ms detect_latency=3642 us
+wdog: REGISTER pid=7630871 budget=500 ms
+wdog: DEPARTED pid=7626772 (close path; was in good standing)
+wdog: DEPARTED pid=7630870 (close path; was in good standing)
+wdog: REGISTER pid=7639060 budget=300 ms
+wdog: MISS pid=7639060 budget=300 ms detect_latency=1942 us
+wdog: REGISTER pid=7639062 budget=300 ms
+wdog: DEPARTED pid=7639060 (close path; was in good standing)
+wdog: DEPARTED pid=7630871 (close path; was in good standing)
+wdog: DEPARTED pid=7630869 (close path; was in good standing)
+wdog: REGISTER pid=7651348 budget=500 ms
+wdog: REGISTER pid=7651349 budget=300 ms
+wdog: DEPARTED pid=7639062 (close path; was in good standing)
+wdog: REGISTER pid=7655446 budget=300 ms
+wdog: DEPARTED pid=7651348 (close path; was in good standing)
+wdog: REGISTER pid=7659540 budget=300 ms
+wdog: DEPARTED pid=7651349 (close path; was in good standing)
+wdog: MISS pid=7659540 budget=300 ms detect_latency=1910 us
+wdog: DEPARTED pid=7655446 (close path; was in good standing)
+wdog: REGISTER pid=7667733 budget=500 ms
+wdog: DEPARTED pid=7659540 (close path; was in good standing)
+wdog: REGISTER pid=7671828 budget=300 ms
+wdog: MISS pid=7671828 budget=300 ms detect_latency=4664 us
+wdog: DEPARTED pid=7667733 (close path; was in good standing)
+wdog: REGISTER pid=7675925 budget=300 ms
+wdog: REGISTER pid=7675926 budget=300 ms
+wdog: DEPARTED pid=7671828 (close path; was in good standing)
+wdog: MISS pid=7675926 budget=300 ms detect_latency=3685 us
+wdog: REGISTER pid=7680020 budget=500 ms
+wdog: DEPARTED pid=7675925 (close path; was in good standing)
+wdog: DEPARTED pid=7675926 (close path; was in good standing)
+wdog: MISS pid=7680020 budget=500 ms detect_latency=2628 us
+wdog: REGISTER pid=7688213 budget=200 ms
+wdog: REGISTER pid=7688214 budget=300 ms
+wdog: DEPARTED pid=7680020 (close path; was in good standing)
+wdog: MISS pid=7688214 budget=300 ms detect_latency=863 us
+wdog: REGISTER pid=7692308 budget=300 ms
+wdog: MISS pid=7692308 budget=300 ms detect_latency=4820 us
+wdog: DEPARTED pid=7688214 (close path; was in good standing)
+wdog: REGISTER pid=7696406 budget=500 ms
+wdog: DEPARTED pid=7688213 (close path; was in good standing)
+wdog: MISS pid=7696406 budget=500 ms detect_latency=2008 us
+wdog: DEPARTED pid=7692308 (close path; was in good standing)
+wdog: REGISTER pid=7704596 budget=500 ms
+wdog: REGISTER pid=7704597 budget=200 ms
+wdog: DEPARTED pid=7696406 (close path; was in good standing)
+wdog: MISS pid=7704597 budget=200 ms detect_latency=4820 us
+wdog: REGISTER pid=7708694 budget=500 ms
+wdog: DEPARTED pid=7704597 (close path; was in good standing)
+wdog: REGISTER pid=7712789 budget=300 ms
+wdog: DEPARTED pid=7704596 (close path; was in good standing)
+wdog: REGISTER pid=7716884 budget=500 ms
+wdog: REGISTER pid=7716887 budget=200 ms
+wdog: DEPARTED pid=7712789 (close path; was in good standing)
+wdog: REGISTER pid=7720981 budget=300 ms
+wdog: DEPARTED pid=7708694 (close path; was in good standing)
+wdog: REGISTER pid=7725078 budget=300 ms
+wdog: REGISTER pid=7725080 budget=300 ms
+wdog: DEPARTED pid=7716884 (close path; was in good standing)
+wdog: MISS pid=7725080 budget=300 ms detect_latency=1802 us
+wdog: DEPARTED pid=7716887 (close path; was in good standing)
+wdog: REGISTER pid=7733268 budget=200 ms
+wdog: DEPARTED pid=7720981 (close path; was in good standing)
+wdog: DEPARTED pid=7725080 (close path; was in good standing)
+wdog: REGISTER pid=7741461 budget=500 ms
+wdog: DEPARTED pid=7725078 (close path; was in good standing)
+wdog: REGISTER pid=7745558 budget=500 ms
+wdog: DEPARTED pid=7741461 (close path; was in good standing)
+wdog: MISS pid=7745558 budget=500 ms detect_latency=688 us
+wdog: REGISTER pid=7749653 budget=500 ms
+wdog: DEPARTED pid=7733268 (close path; was in good standing)
+wdog: DEPARTED pid=7745558 (close path; was in good standing)
+wdog: REGISTER pid=7757844 budget=200 ms
+wdog: MISS pid=7757844 budget=200 ms detect_latency=788 us
+wdog: DEPARTED pid=7749653 (close path; was in good standing)
+wdog: REGISTER pid=7761941 budget=300 ms
+wdog: DEPARTED pid=7757844 (close path; was in good standing)
+wdog: REGISTER pid=7766036 budget=300 ms
+wdog: REGISTER pid=7766038 budget=500 ms
+wdog: DEPARTED pid=7766036 (close path; was in good standing)
+wdog: REGISTER pid=7770132 budget=200 ms
+wdog: REGISTER pid=7770135 budget=300 ms
+wdog: DEPARTED pid=7761941 (close path; was in good standing)
+wdog: REGISTER pid=7774229 budget=200 ms
+wdog: DEPARTED pid=7766038 (close path; was in good standing)
+wdog: MISS pid=7774229 budget=200 ms detect_latency=2859 us
+wdog: REGISTER pid=7778326 budget=200 ms
+wdog: DEPARTED pid=7774229 (close path; was in good standing)
+wdog: DEPARTED pid=7770135 (close path; was in good standing)
+wdog: REGISTER pid=7782421 budget=500 ms
+wdog: DEPARTED pid=7770132 (close path; was in good standing)
+wdog: MISS pid=7782421 budget=500 ms detect_latency=779 us
+wdog: REGISTER pid=7790612 budget=300 ms
+wdog: MISS pid=7790612 budget=300 ms detect_latency=811 us
+wdog: REGISTER pid=7790615 budget=200 ms
+wdog: DEPARTED pid=7790612 (close path; was in good standing)
+wdog: MISS pid=7790615 budget=200 ms detect_latency=1788 us
+wdog: DEPARTED pid=7782421 (close path; was in good standing)
+wdog: REGISTER pid=7798804 budget=200 ms
+wdog: DEPARTED pid=7790615 (close path; was in good standing)
+wdog: REGISTER pid=7802901 budget=200 ms
+wdog: DEPARTED pid=7778326 (close path; was in good standing)
+wdog: MISS pid=7802901 budget=200 ms detect_latency=3901 us
+wdog: REGISTER pid=7806998 budget=200 ms
+wdog: DEPARTED pid=7802901 (close path; was in good standing)
+wdog: REGISTER pid=7811093 budget=300 ms
+wdog: DEPARTED pid=7798804 (close path; was in good standing)
+wdog: REGISTER pid=7815188 budget=300 ms
+wdog: REGISTER pid=7815191 budget=200 ms
+wdog: DEPARTED pid=7811093 (close path; was in good standing)
+wdog: MISS pid=7815191 budget=200 ms detect_latency=4799 us
+wdog: DEPARTED pid=7806998 (close path; was in good standing)
+wdog: REGISTER pid=7823381 budget=500 ms
+wdog: DEPARTED pid=7815188 (close path; was in good standing)
+wdog: DEPARTED pid=7815191 (close path; was in good standing)
+wdog: REGISTER pid=7831572 budget=200 ms
+wdog: DEPARTED pid=7823381 (close path; was in good standing)
+wdog: REGISTER pid=7835669 budget=200 ms
+wdog: REGISTER pid=7835670 budget=300 ms
+wdog: REGISTER pid=7835671 budget=300 ms
+wdog: MISS pid=7835671 budget=300 ms detect_latency=1882 us
+wdog: DEPARTED pid=7835670 (close path; was in good standing)
+wdog: DEPARTED pid=7831572 (close path; was in good standing)
+wdog: REGISTER pid=7843860 budget=300 ms
+wdog: DEPARTED pid=7835669 (close path; was in good standing)
+wdog: MISS pid=7843860 budget=300 ms detect_latency=2722 us
+wdog: REGISTER pid=7847957 budget=500 ms
+wdog: DEPARTED pid=7835671 (close path; was in good standing)
+wdog: DEPARTED pid=7843860 (close path; was in good standing)
+wdog: REGISTER pid=7856148 budget=200 ms
+wdog: REGISTER pid=7856150 budget=300 ms
+wdog: DEPARTED pid=7847957 (close path; was in good standing)
+wdog: REGISTER pid=7856151 budget=300 ms
+wdog: DEPARTED pid=7856148 (close path; was in good standing)
+wdog: REGISTER pid=7860245 budget=200 ms
+wdog: DEPARTED pid=7856151 (close path; was in good standing)
+wdog: REGISTER pid=7864340 budget=200 ms
+wdog: DEPARTED pid=7856150 (close path; was in good standing)
+wdog: REGISTER pid=7872534 budget=300 ms
+wdog: MISS pid=7872534 budget=300 ms detect_latency=1883 us
+wdog: REGISTER pid=7872535 budget=300 ms
+wdog: MISS pid=7872535 budget=300 ms detect_latency=2866 us
+wdog: DEPARTED pid=7872534 (close path; was in good standing)
+wdog: REGISTER pid=7876630 budget=200 ms
+wdog: DEPARTED pid=7872535 (close path; was in good standing)
+wdog: REGISTER pid=7880727 budget=200 ms
+wdog: DEPARTED pid=7860245 (close path; was in good standing)
+wdog: DEPARTED pid=7864340 (close path; was in good standing)
+wdog: REGISTER pid=7888916 budget=200 ms
+wdog: MISS pid=7888916 budget=200 ms detect_latency=938 us
+wdog: DEPARTED pid=7880727 (close path; was in good standing)
+wdog: DEPARTED pid=7876630 (close path; was in good standing)
+wdog: REGISTER pid=7897109 budget=200 ms
+wdog: DEPARTED pid=7888916 (close path; was in good standing)
+wdog: REGISTER pid=7901204 budget=500 ms
+wdog: REGISTER pid=7901206 budget=300 ms
+wdog: REGISTER pid=7901207 budget=300 ms
+wdog: DEPARTED pid=7901204 (close path; was in good standing)
+wdog: MISS pid=7901207 budget=300 ms detect_latency=2069 us
+wdog: DEPARTED pid=7901206 (close path; was in good standing)
+wdog: REGISTER pid=7909396 budget=500 ms
+wdog: DEPARTED pid=7901207 (close path; was in good standing)
+wdog: DEPARTED pid=7897109 (close path; was in good standing)
+wdog: MISS pid=7909396 budget=500 ms detect_latency=4761 us
+wdog: REGISTER pid=7917589 budget=300 ms
+wdog: DEPARTED pid=7909396 (close path; was in good standing)
+wdog: REGISTER pid=7921684 budget=200 ms
+wdog: REGISTER pid=7921686 budget=500 ms
+wdog: DEPARTED pid=7917589 (close path; was in good standing)
+wdog: REGISTER pid=7925781 budget=500 ms
+wdog: DEPARTED pid=7921684 (close path; was in good standing)
+wdog: REGISTER pid=7929876 budget=500 ms
+wdog: DEPARTED pid=7921686 (close path; was in good standing)
+wdog: REGISTER pid=7933974 budget=300 ms
+wdog: DEPARTED pid=7929876 (close path; was in good standing)
+wdog: DEPARTED pid=7925781 (close path; was in good standing)
+wdog: REGISTER pid=7942164 budget=300 ms
+wdog: MISS pid=7942164 budget=300 ms detect_latency=2965 us
+wdog: REGISTER pid=7942165 budget=500 ms
+wdog: MISS pid=7942165 budget=500 ms detect_latency=4901 us
+wdog: REGISTER pid=7942167 budget=500 ms
+wdog: DEPARTED pid=7942164 (close path; was in good standing)
+wdog: DEPARTED pid=7942165 (close path; was in good standing)
+wdog: REGISTER pid=7950356 budget=500 ms
+wdog: DEPARTED pid=7933974 (close path; was in good standing)
+wdog: REGISTER pid=7954453 budget=200 ms
+wdog: MISS pid=7954453 budget=200 ms detect_latency=1779 us
+wdog: REGISTER pid=7954454 budget=200 ms
+wdog: DEPARTED pid=7954453 (close path; was in good standing)
+wdog: DEPARTED pid=7950356 (close path; was in good standing)
+wdog: DEPARTED pid=7942167 (close path; was in good standing)
+wdog: REGISTER pid=7962644 budget=500 ms
+wdog: MISS pid=7962644 budget=500 ms detect_latency=2768 us
+wdog: REGISTER pid=7966741 budget=300 ms
+wdog: REGISTER pid=7966743 budget=300 ms
+wdog: DEPARTED pid=7962644 (close path; was in good standing)
+wdog: REGISTER pid=7970836 budget=300 ms
+wdog: MISS pid=7970836 budget=300 ms detect_latency=4843 us
+wdog: DEPARTED pid=7954454 (close path; was in good standing)
+wdog: REGISTER pid=7974934 budget=200 ms
+wdog: DEPARTED pid=7970836 (close path; was in good standing)
+wdog: DEPARTED pid=7966743 (close path; was in good standing)
+wdog: REGISTER pid=7983124 budget=300 ms
+wdog: DEPARTED pid=7966741 (close path; was in good standing)
+wdog: REGISTER pid=7987221 budget=500 ms
+wdog: DEPARTED pid=7974934 (close path; was in good standing)
+wdog: MISS pid=7987221 budget=500 ms detect_latency=1838 us
+wdog: REGISTER pid=7991318 budget=200 ms
+wdog: REGISTER pid=7991319 budget=300 ms
+wdog: DEPARTED pid=7987221 (close path; was in good standing)
+wdog: REGISTER pid=7995413 budget=500 ms
+wdog: DEPARTED pid=7983124 (close path; was in good standing)
+wdog: DEPARTED pid=7991318 (close path; was in good standing)
+wdog: REGISTER pid=8003604 budget=500 ms
+wdog: MISS pid=8003604 budget=500 ms detect_latency=4713 us
+wdog: REGISTER pid=8003606 budget=300 ms
+wdog: DEPARTED pid=7995413 (close path; was in good standing)
+wdog: DEPARTED pid=8003604 (close path; was in good standing)
+wdog: REGISTER pid=8011796 budget=200 ms
+wdog: DEPARTED pid=7991319 (close path; was in good standing)
+wdog: DEPARTED pid=8003606 (close path; was in good standing)
+wdog: MISS pid=8011796 budget=200 ms detect_latency=5010 us
+wdog: REGISTER pid=8019989 budget=300 ms
+wdog: DEPARTED pid=8011796 (close path; was in good standing)
+wdog: REGISTER pid=8024084 budget=200 ms
+wdog: REGISTER pid=8024086 budget=500 ms
+wdog: DEPARTED pid=8019989 (close path; was in good standing)
+wdog: REGISTER pid=8028181 budget=300 ms
+wdog: DEPARTED pid=8024084 (close path; was in good standing)
+wdog: REGISTER pid=8032276 budget=300 ms
+wdog: MISS pid=8032276 budget=300 ms detect_latency=908 us
+wdog: REGISTER pid=8032279 budget=500 ms
+wdog: DEPARTED pid=8028181 (close path; was in good standing)
+wdog: REGISTER pid=8036373 budget=500 ms
+wdog: DEPARTED pid=8032276 (close path; was in good standing)
+wdog: DEPARTED pid=8024086 (close path; was in good standing)
+wdog: REGISTER pid=8044564 budget=300 ms
+wdog: MISS pid=8044564 budget=300 ms detect_latency=708 us
+wdog: REGISTER pid=8044566 budget=500 ms
+wdog: DEPARTED pid=8032279 (close path; was in good standing)
+wdog: MISS pid=8044566 budget=500 ms detect_latency=1046 us
+wdog: DEPARTED pid=8044564 (close path; was in good standing)
+wdog: REGISTER pid=8048663 budget=500 ms
+wdog: REGISTER pid=8052756 budget=300 ms
+wdog: DEPARTED pid=8036373 (close path; was in good standing)
+wdog: DEPARTED pid=8044566 (close path; was in good standing)
+wdog: MISS pid=8052756 budget=300 ms detect_latency=4778 us
+wdog: REGISTER pid=8060949 budget=200 ms
+wdog: DEPARTED pid=8052756 (close path; was in good standing)
+wdog: REGISTER pid=8065044 budget=200 ms
+wdog: MISS pid=8065044 budget=200 ms detect_latency=2921 us
+wdog: REGISTER pid=8065046 budget=500 ms
+wdog: DEPARTED pid=8048663 (close path; was in good standing)
+wdog: DEPARTED pid=8065044 (close path; was in good standing)
+wdog: DEPARTED pid=8060949 (close path; was in good standing)
+wdog: REGISTER pid=8077332 budget=300 ms
+wdog: REGISTER pid=8077333 budget=500 ms
+wdog: REGISTER pid=8077335 budget=300 ms
+wdog: DEPARTED pid=8065046 (close path; was in good standing)
+wdog: DEPARTED pid=8077332 (close path; was in good standing)
+wdog: REGISTER pid=8085524 budget=500 ms
+wdog: DEPARTED pid=8077333 (close path; was in good standing)
+wdog: DEPARTED pid=8077335 (close path; was in good standing)
+wdog: MISS pid=8085524 budget=500 ms detect_latency=1755 us
+wdog: REGISTER pid=8093717 budget=200 ms
+wdog: MISS pid=8093717 budget=200 ms detect_latency=3958 us
+wdog: DEPARTED pid=8085524 (close path; was in good standing)
+wdog: REGISTER pid=8097812 budget=300 ms
+wdog: MISS pid=8097812 budget=300 ms detect_latency=4828 us
+wdog: DEPARTED pid=8093717 (close path; was in good standing)
+wdog: REGISTER pid=8101909 budget=300 ms
+wdog: REGISTER pid=8101910 budget=300 ms
+wdog: DEPARTED pid=8097812 (close path; was in good standing)
+wdog: MISS pid=8101910 budget=300 ms detect_latency=3917 us
+wdog: REGISTER pid=8106004 budget=200 ms
+wdog: DEPARTED pid=8101909 (close path; was in good standing)
+wdog: DEPARTED pid=8101910 (close path; was in good standing)
+wdog: REGISTER pid=8114197 budget=200 ms
+wdog: REGISTER pid=8114198 budget=300 ms
+wdog: REGISTER pid=8114199 budget=300 ms
+wdog: DEPARTED pid=8114197 (close path; was in good standing)
+wdog: MISS pid=8114199 budget=300 ms detect_latency=2798 us
+wdog: REGISTER pid=8118293 budget=500 ms
+wdog: DEPARTED pid=8114198 (close path; was in good standing)
+wdog: DEPARTED pid=8114199 (close path; was in good standing)
+wdog: DEPARTED pid=8106004 (close path; was in good standing)
+wdog: REGISTER pid=8130580 budget=200 ms
+wdog: REGISTER pid=8130582 budget=200 ms
+wdog: REGISTER pid=8130583 budget=300 ms
+wdog: DEPARTED pid=8130580 (close path; was in good standing)
+wdog: REGISTER pid=8130584 budget=200 ms
+wdog: MISS pid=8130584 budget=200 ms detect_latency=2010 us
+wdog: DEPARTED pid=8130582 (close path; was in good standing)
+wdog: DEPARTED pid=8118293 (close path; was in good standing)
+wdog: REGISTER pid=8142868 budget=200 ms
+wdog: DEPARTED pid=8130584 (close path; was in good standing)
+wdog: REGISTER pid=8146965 budget=200 ms
+wdog: DEPARTED pid=8130583 (close path; was in good standing)
+wdog: REGISTER pid=8151062 budget=200 ms
+wdog: MISS pid=8151062 budget=200 ms detect_latency=1940 us
+wdog: REGISTER pid=8151063 budget=300 ms
+wdog: DEPARTED pid=8142868 (close path; was in good standing)
+wdog: DEPARTED pid=8151062 (close path; was in good standing)
+wdog: DEPARTED pid=8146965 (close path; was in good standing)
+wdog: REGISTER pid=8163348 budget=300 ms
+wdog: MISS pid=8163348 budget=300 ms detect_latency=2795 us
+wdog: DEPARTED pid=8151063 (close path; was in good standing)
+wdog: REGISTER pid=8167445 budget=500 ms
+wdog: DEPARTED pid=8163348 (close path; was in good standing)
+wdog: REGISTER pid=8171540 budget=500 ms
+wdog: REGISTER pid=8171542 budget=300 ms
+wdog: REGISTER pid=8171543 budget=500 ms
+wdog: DEPARTED pid=8171540 (close path; was in good standing)
+wdog: MISS pid=8171543 budget=500 ms detect_latency=1784 us
+wdog: REGISTER pid=8175636 budget=200 ms
+wdog: DEPARTED pid=8171543 (close path; was in good standing)
+wdog: DEPARTED pid=8167445 (close path; was in good standing)
+wdog: REGISTER pid=8183829 budget=500 ms
+wdog: REGISTER pid=8183831 budget=200 ms
+wdog: DEPARTED pid=8183829 (close path; was in good standing)
+wdog: DEPARTED pid=8171542 (close path; was in good standing)
+wdog: REGISTER pid=8192021 budget=300 ms
+wdog: DEPARTED pid=8183831 (close path; was in good standing)
+wdog: MISS pid=8192021 budget=300 ms detect_latency=4528 us
+wdog: REGISTER pid=8196118 budget=300 ms
+wdog: DEPARTED pid=8175636 (close path; was in good standing)
+wdog: DEPARTED pid=8192021 (close path; was in good standing)
+wdog: MISS pid=8196118 budget=300 ms detect_latency=1822 us
+wdog: REGISTER pid=8204308 budget=500 ms
+wdog: REGISTER pid=8204309 budget=300 ms
+wdog: DEPARTED pid=8196118 (close path; was in good standing)
+wdog: MISS pid=8204309 budget=300 ms detect_latency=3882 us
+wdog: REGISTER pid=8208406 budget=200 ms
+wdog: DEPARTED pid=8204309 (close path; was in good standing)
+wdog: REGISTER pid=8212501 budget=500 ms
+wdog: MISS pid=8212501 budget=500 ms detect_latency=1902 us
+wdog: REGISTER pid=8212503 budget=500 ms
+wdog: DEPARTED pid=8208406 (close path; was in good standing)
+wdog: DEPARTED pid=8204308 (close path; was in good standing)
+wdog: REGISTER pid=8220692 budget=200 ms
+wdog: DEPARTED pid=8212501 (close path; was in good standing)
+wdog: REGISTER pid=8224789 budget=200 ms
+wdog: MISS pid=8224789 budget=200 ms detect_latency=494 us
+wdog: DEPARTED pid=8220692 (close path; was in good standing)
+wdog: DEPARTED pid=8212503 (close path; was in good standing)
+wdog: REGISTER pid=8232980 budget=200 ms
+wdog: MISS pid=8232980 budget=200 ms detect_latency=4974 us
+wdog: DEPARTED pid=8224789 (close path; was in good standing)
+wdog: REGISTER pid=8237077 budget=300 ms
+wdog: DEPARTED pid=8232980 (close path; was in good standing)
+wdog: REGISTER pid=8241172 budget=300 ms
+wdog: REGISTER pid=8241174 budget=300 ms
+wdog: REGISTER pid=8241175 budget=500 ms
+wdog: MISS pid=8241175 budget=500 ms detect_latency=894 us
+wdog: REGISTER pid=8241176 budget=200 ms
+wdog: DEPARTED pid=8237077 (close path; was in good standing)
+wdog: DEPARTED pid=8241172 (close path; was in good standing)
+wdog: REGISTER pid=8249364 budget=500 ms
+wdog: DEPARTED pid=8241175 (close path; was in good standing)
+wdog: DEPARTED pid=8241174 (close path; was in good standing)
+wdog: REGISTER pid=8257557 budget=300 ms
+wdog: DEPARTED pid=8249364 (close path; was in good standing)
+wdog: REGISTER pid=8261652 budget=200 ms
+wdog: REGISTER pid=8261654 budget=500 ms
+wdog: DEPARTED pid=8241176 (close path; was in good standing)
+wdog: REGISTER pid=8265751 budget=300 ms
+wdog: MISS pid=8265751 budget=300 ms detect_latency=2958 us
+wdog: DEPARTED pid=8261652 (close path; was in good standing)
+wdog: REGISTER pid=8269844 budget=300 ms
+wdog: DEPARTED pid=8261654 (close path; was in good standing)
+wdog: DEPARTED pid=8257557 (close path; was in good standing)
+wdog: DEPARTED pid=8265751 (close path; was in good standing)
+wdog: REGISTER pid=8282133 budget=300 ms
+wdog: MISS pid=8282133 budget=300 ms detect_latency=4121 us
+wdog: REGISTER pid=8282134 budget=200 ms
+wdog: DEPARTED pid=8269844 (close path; was in good standing)
+wdog: REGISTER pid=8286228 budget=200 ms
+wdog: DEPARTED pid=8282133 (close path; was in good standing)
+wdog: REGISTER pid=8290325 budget=300 ms
+wdog: REGISTER pid=8290327 budget=200 ms
+wdog: MISS pid=8290327 budget=200 ms detect_latency=3000 us
+wdog: REGISTER pid=8290328 budget=300 ms
+wdog: DEPARTED pid=8286228 (close path; was in good standing)
+wdog: MISS pid=8290328 budget=300 ms detect_latency=3987 us
+wdog: DEPARTED pid=8290327 (close path; was in good standing)
+wdog: DEPARTED pid=8282134 (close path; was in good standing)
+wdog: REGISTER pid=8298516 budget=300 ms
+wdog: DEPARTED pid=8290325 (close path; was in good standing)
+wdog: DEPARTED pid=8290328 (close path; was in good standing)
+wdog: REGISTER pid=8310805 budget=500 ms
+wdog: MISS pid=8310805 budget=500 ms detect_latency=4644 us
+wdog: REGISTER pid=8310806 budget=200 ms
+wdog: DEPARTED pid=8310805 (close path; was in good standing)
+wdog: DEPARTED pid=8298516 (close path; was in good standing)
+wdog: REGISTER pid=8318996 budget=500 ms
+wdog: REGISTER pid=8318997 budget=500 ms
+wdog: REGISTER pid=8318999 budget=200 ms
+wdog: DEPARTED pid=8310806 (close path; was in good standing)
+wdog: DEPARTED pid=8318996 (close path; was in good standing)
+wdog: REGISTER pid=8327188 budget=300 ms
+wdog: REGISTER pid=8327190 budget=500 ms
+wdog: DEPARTED pid=8318997 (close path; was in good standing)
+wdog: MISS pid=8327190 budget=500 ms detect_latency=3832 us
+wdog: REGISTER pid=8331285 budget=500 ms
+wdog: DEPARTED pid=8327190 (close path; was in good standing)
+wdog: REGISTER pid=8335382 budget=500 ms
+wdog: DEPARTED pid=8318999 (close path; was in good standing)
+wdog: REGISTER pid=8339479 budget=200 ms
+wdog: DEPARTED pid=8331285 (close path; was in good standing)
+wdog: DEPARTED pid=8327188 (close path; was in good standing)
+wdog: REGISTER pid=8347668 budget=300 ms
+wdog: DEPARTED pid=8339479 (close path; was in good standing)
+wdog: REGISTER pid=8351765 budget=500 ms
+wdog: DEPARTED pid=8335382 (close path; was in good standing)
+wdog: REGISTER pid=8355862 budget=500 ms
+wdog: DEPARTED pid=8351765 (close path; was in good standing)
+wdog: REGISTER pid=8355863 budget=300 ms
+wdog: REGISTER pid=8359957 budget=200 ms
+wdog: DEPARTED pid=8347668 (close path; was in good standing)
+wdog: REGISTER pid=8364052 budget=300 ms
+wdog: DEPARTED pid=8355863 (close path; was in good standing)
+wdog: DEPARTED pid=8355862 (close path; was in good standing)
+wdog: DEPARTED pid=8359957 (close path; was in good standing)
+wdog: REGISTER pid=8376341 budget=500 ms
+wdog: REGISTER pid=8376342 budget=200 ms
+wdog: DEPARTED pid=8376341 (close path; was in good standing)
+wdog: REGISTER pid=8376343 budget=300 ms
+wdog: MISS pid=8376343 budget=300 ms detect_latency=2718 us
+wdog: DEPARTED pid=8376342 (close path; was in good standing)
+wdog: REGISTER pid=8384533 budget=300 ms
+wdog: DEPARTED pid=8376343 (close path; was in good standing)
+wdog: REGISTER pid=8388630 budget=200 ms
+wdog: DEPARTED pid=8364052 (close path; was in good standing)
+wdog: MISS pid=8388630 budget=200 ms detect_latency=3024 us
+wdog: DEPARTED pid=8388630 (close path; was in good standing)
+wdog: REGISTER pid=8392724 budget=500 ms
+wdog: MISS pid=8392724 budget=500 ms detect_latency=4751 us
+wdog: REGISTER pid=8396822 budget=300 ms
+wdog: DEPARTED pid=8392724 (close path; was in good standing)
+wdog: DEPARTED pid=8384533 (close path; was in good standing)
+wdog: REGISTER pid=8400916 budget=300 ms
+wdog: REGISTER pid=8405013 budget=200 ms
+wdog: MISS pid=8405013 budget=200 ms detect_latency=4899 us
+wdog: REGISTER pid=8405015 budget=300 ms
+wdog: MISS pid=8405015 budget=300 ms detect_latency=3049 us
+wdog: DEPARTED pid=8405013 (close path; was in good standing)
+wdog: REGISTER pid=8409109 budget=300 ms
+wdog: DEPARTED pid=8405015 (close path; was in good standing)
+wdog: DEPARTED pid=8396822 (close path; was in good standing)
+wdog: REGISTER pid=8417302 budget=500 ms
+wdog: DEPARTED pid=8400916 (close path; was in good standing)
+wdog: REGISTER pid=8417303 budget=200 ms
+wdog: DEPARTED pid=8417302 (close path; was in good standing)
+wdog: REGISTER pid=8425492 budget=200 ms
+wdog: DEPARTED pid=8409109 (close path; was in good standing)
+wdog: REGISTER pid=8429589 budget=200 ms
+wdog: DEPARTED pid=8417303 (close path; was in good standing)
+wdog: REGISTER pid=8433686 budget=500 ms
+wdog: DEPARTED pid=8429589 (close path; was in good standing)
+wdog: MISS pid=8433686 budget=500 ms detect_latency=3997 us
+wdog: REGISTER pid=8437781 budget=500 ms
+wdog: REGISTER pid=8437783 budget=300 ms
+wdog: DEPARTED pid=8433686 (close path; was in good standing)
+wdog: DEPARTED pid=8425492 (close path; was in good standing)
+wdog: REGISTER pid=8445972 budget=500 ms
+wdog: DEPARTED pid=8437781 (close path; was in good standing)
+wdog: REGISTER pid=8450069 budget=200 ms
+wdog: DEPARTED pid=8445972 (close path; was in good standing)
+wdog: MISS pid=8450069 budget=200 ms detect_latency=4891 us
+wdog: REGISTER pid=8454164 budget=200 ms
+wdog: MISS pid=8454164 budget=200 ms detect_latency=2742 us
+wdog: DEPARTED pid=8450069 (close path; was in good standing)
+wdog: REGISTER pid=8458261 budget=500 ms
+wdog: DEPARTED pid=8437783 (close path; was in good standing)
+wdog: DEPARTED pid=8454164 (close path; was in good standing)
+wdog: MISS pid=8458261 budget=500 ms detect_latency=2757 us
+wdog: REGISTER pid=8466452 budget=300 ms
+wdog: MISS pid=8466452 budget=300 ms detect_latency=3811 us
+wdog: REGISTER pid=8466454 budget=500 ms
+wdog: DEPARTED pid=8466452 (close path; was in good standing)
+wdog: DEPARTED pid=8458261 (close path; was in good standing)
+wdog: MISS pid=8466454 budget=500 ms detect_latency=1805 us
+wdog: REGISTER pid=8474644 budget=500 ms
+wdog: MISS pid=8474644 budget=500 ms detect_latency=710 us
+wdog: REGISTER pid=8474645 budget=300 ms
+wdog: DEPARTED pid=8466454 (close path; was in good standing)
+wdog: DEPARTED pid=8474644 (close path; was in good standing)
+wdog: REGISTER pid=8482836 budget=200 ms
+wdog: REGISTER pid=8482838 budget=500 ms
+wdog: DEPARTED pid=8474645 (close path; was in good standing)
+wdog: DEPARTED pid=8482836 (close path; was in good standing)
+wdog: REGISTER pid=8491028 budget=300 ms
+wdog: DEPARTED pid=8482838 (close path; was in good standing)
+wdog: REGISTER pid=8495125 budget=200 ms
+wdog: REGISTER pid=8495126 budget=500 ms
+wdog: MISS pid=8495126 budget=500 ms detect_latency=1770 us
+wdog: REGISTER pid=8495127 budget=500 ms
+wdog: MISS pid=8495127 budget=500 ms detect_latency=708 us
+wdog: REGISTER pid=8495128 budget=200 ms
+wdog: DEPARTED pid=8491028 (close path; was in good standing)
+wdog: DEPARTED pid=8495127 (close path; was in good standing)
+wdog: DEPARTED pid=8495126 (close path; was in good standing)
+wdog: MISS pid=8495128 budget=200 ms detect_latency=3847 us
+wdog: REGISTER pid=8507412 budget=200 ms
+wdog: DEPARTED pid=8495125 (close path; was in good standing)
+wdog: REGISTER pid=8511509 budget=500 ms
+wdog: DEPARTED pid=8495128 (close path; was in good standing)
+wdog: REGISTER pid=8515606 budget=200 ms
+wdog: REGISTER pid=8515607 budget=500 ms
+wdog: DEPARTED pid=8507412 (close path; was in good standing)
+wdog: REGISTER pid=8519700 budget=500 ms
+wdog: MISS pid=8519700 budget=500 ms detect_latency=4315 us
+wdog: DEPARTED pid=8515606 (close path; was in good standing)
+wdog: REGISTER pid=8519704 budget=200 ms
+wdog: MISS pid=8519704 budget=200 ms detect_latency=2872 us
+wdog: DEPARTED pid=8511509 (close path; was in good standing)
+wdog: REGISTER pid=8527893 budget=300 ms
+wdog: DEPARTED pid=8519704 (close path; was in good standing)
+wdog: DEPARTED pid=8519700 (close path; was in good standing)
+wdog: REGISTER pid=8536084 budget=200 ms
+wdog: DEPARTED pid=8515607 (close path; was in good standing)
+wdog: REGISTER pid=8540182 budget=500 ms
+wdog: REGISTER pid=8540183 budget=500 ms
+wdog: DEPARTED pid=8536084 (close path; was in good standing)
+wdog: MISS pid=8540183 budget=500 ms detect_latency=3792 us
+wdog: REGISTER pid=8544276 budget=500 ms
+wdog: MISS pid=8544276 budget=500 ms detect_latency=1905 us
+wdog: DEPARTED pid=8527893 (close path; was in good standing)
+wdog: REGISTER pid=8548373 budget=300 ms
+wdog: DEPARTED pid=8540183 (close path; was in good standing)
+wdog: MISS pid=8548373 budget=300 ms detect_latency=1827 us
+wdog: DEPARTED pid=8544276 (close path; was in good standing)
+wdog: REGISTER pid=8556564 budget=500 ms
+wdog: DEPARTED pid=8548373 (close path; was in good standing)
+wdog: REGISTER pid=8560661 budget=500 ms
+wdog: DEPARTED pid=8540182 (close path; was in good standing)
+wdog: MISS pid=8560661 budget=500 ms detect_latency=4791 us
+wdog: REGISTER pid=8564758 budget=500 ms
+wdog: DEPARTED pid=8556564 (close path; was in good standing)
+wdog: REGISTER pid=8568852 budget=500 ms
+wdog: DEPARTED pid=8560661 (close path; was in good standing)
+wdog: DEPARTED pid=8564758 (close path; was in good standing)
+wdog: REGISTER pid=8577045 budget=300 ms
+wdog: MISS pid=8577045 budget=300 ms detect_latency=1147 us
+wdog: DEPARTED pid=8568852 (close path; was in good standing)
+wdog: REGISTER pid=8581140 budget=200 ms
+wdog: DEPARTED pid=8577045 (close path; was in good standing)
+wdog: REGISTER pid=8585237 budget=500 ms
+wdog: MISS pid=8585237 budget=500 ms detect_latency=4008 us
+wdog: REGISTER pid=8585238 budget=200 ms
+wdog: DEPARTED pid=8585237 (close path; was in good standing)
+wdog: REGISTER pid=8589333 budget=300 ms
+wdog: REGISTER pid=8589335 budget=200 ms
+wdog: DEPARTED pid=8585238 (close path; was in good standing)
+wdog: DEPARTED pid=8581140 (close path; was in good standing)
+wdog: REGISTER pid=8597524 budget=500 ms
+wdog: DEPARTED pid=8589335 (close path; was in good standing)
+wdog: DEPARTED pid=8589333 (close path; was in good standing)
+wdog: MISS pid=8597524 budget=500 ms detect_latency=910 us
+wdog: REGISTER pid=8605717 budget=200 ms
+wdog: MISS pid=8605717 budget=200 ms detect_latency=2809 us
+wdog: REGISTER pid=8605718 budget=200 ms
+wdog: MISS pid=8605718 budget=200 ms detect_latency=755 us
+wdog: DEPARTED pid=8597524 (close path; was in good standing)
+wdog: REGISTER pid=8609812 budget=300 ms
+wdog: DEPARTED pid=8605717 (close path; was in good standing)
+wdog: DEPARTED pid=8605718 (close path; was in good standing)
+wdog: REGISTER pid=8618005 budget=300 ms
+wdog: REGISTER pid=8618006 budget=200 ms
+wdog: REGISTER pid=8618007 budget=200 ms
+wdog: DEPARTED pid=8609812 (close path; was in good standing)
+wdog: MISS pid=8618007 budget=200 ms detect_latency=1753 us
+wdog: DEPARTED pid=8618005 (close path; was in good standing)
+wdog: REGISTER pid=8626196 budget=300 ms
+wdog: MISS pid=8626196 budget=300 ms detect_latency=4776 us
+wdog: DEPARTED pid=8618006 (close path; was in good standing)
+wdog: DEPARTED pid=8618007 (close path; was in good standing)
+wdog: REGISTER pid=8630293 budget=200 ms
+wdog: DEPARTED pid=8626196 (close path; was in good standing)
+wdog: REGISTER pid=8638484 budget=500 ms
+wdog: MISS pid=8638484 budget=500 ms detect_latency=2853 us
+wdog: REGISTER pid=8638486 budget=500 ms
+wdog: DEPARTED pid=8638484 (close path; was in good standing)
+wdog: REGISTER pid=8642580 budget=500 ms
+wdog: DEPARTED pid=8630293 (close path; was in good standing)
+wdog: MISS pid=8642580 budget=500 ms detect_latency=4859 us
+wdog: REGISTER pid=8646677 budget=300 ms
+wdog: DEPARTED pid=8642580 (close path; was in good standing)
+wdog: REGISTER pid=8646679 budget=300 ms
+wdog: REGISTER pid=8650772 budget=200 ms
+wdog: DEPARTED pid=8638486 (close path; was in good standing)
+wdog: DEPARTED pid=8646677 (close path; was in good standing)
+wdog: REGISTER pid=8658965 budget=500 ms
+wdog: DEPARTED pid=8646679 (close path; was in good standing)
+wdog: MISS pid=8658965 budget=500 ms detect_latency=4838 us
+wdog: REGISTER pid=8663062 budget=500 ms
+wdog: DEPARTED pid=8658965 (close path; was in good standing)
+wdog: DEPARTED pid=8650772 (close path; was in good standing)
+wdog: REGISTER pid=8671252 budget=200 ms
+wdog: MISS pid=8671252 budget=200 ms detect_latency=3877 us
+wdog: REGISTER pid=8671253 budget=300 ms
+wdog: REGISTER pid=8671255 budget=500 ms
+wdog: DEPARTED pid=8671252 (close path; was in good standing)
+wdog: MISS pid=8671255 budget=500 ms detect_latency=4995 us
+wdog: REGISTER pid=8675348 budget=200 ms
+wdog: MISS pid=8675348 budget=200 ms detect_latency=1955 us
+wdog: DEPARTED pid=8671253 (close path; was in good standing)
+wdog: DEPARTED pid=8663062 (close path; was in good standing)
+wdog: REGISTER pid=8683541 budget=500 ms
+wdog: DEPARTED pid=8671255 (close path; was in good standing)
+wdog: DEPARTED pid=8675348 (close path; was in good standing)
+wdog: MISS pid=8683541 budget=500 ms detect_latency=1769 us
+wdog: REGISTER pid=8691732 budget=500 ms
+wdog: DEPARTED pid=8683541 (close path; was in good standing)
+wdog: MISS pid=8691732 budget=500 ms detect_latency=3788 us
+wdog: REGISTER pid=8695829 budget=500 ms
+wdog: DEPARTED pid=8691732 (close path; was in good standing)
+wdog: REGISTER pid=8695830 budget=300 ms
+wdog: MISS pid=8695830 budget=300 ms detect_latency=1778 us
+wdog: DEPARTED pid=8695829 (close path; was in good standing)
+wdog: REGISTER pid=8704020 budget=500 ms
+wdog: DEPARTED pid=8695830 (close path; was in good standing)
+wdog: REGISTER pid=8708117 budget=300 ms
+wdog: DEPARTED pid=8704020 (close path; was in good standing)
+wdog: REGISTER pid=8708118 budget=200 ms
+wdog: MISS pid=8708118 budget=200 ms detect_latency=1843 us
+wdog: REGISTER pid=8712212 budget=500 ms
+wdog: DEPARTED pid=8708118 (close path; was in good standing)
+wdog: REGISTER pid=8716310 budget=500 ms
+wdog: DEPARTED pid=8708117 (close path; was in good standing)
+wdog: REGISTER pid=8720405 budget=500 ms
+wdog: REGISTER pid=8720407 budget=200 ms
+wdog: DEPARTED pid=8712212 (close path; was in good standing)
+wdog: REGISTER pid=8724500 budget=300 ms
+wdog: DEPARTED pid=8716310 (close path; was in good standing)
+wdog: REGISTER pid=8728598 budget=200 ms
+wdog: REGISTER pid=8728600 budget=200 ms
+wdog: DEPARTED pid=8720405 (close path; was in good standing)
+wdog: MISS pid=8728600 budget=200 ms detect_latency=1895 us
+wdog: REGISTER pid=8732693 budget=300 ms
+wdog: DEPARTED pid=8728600 (close path; was in good standing)
+wdog: DEPARTED pid=8720407 (close path; was in good standing)
+wdog: DEPARTED pid=8724500 (close path; was in good standing)
+wdog: REGISTER pid=8744980 budget=200 ms
+wdog: DEPARTED pid=8728598 (close path; was in good standing)
+wdog: REGISTER pid=8749078 budget=300 ms
+wdog: MISS pid=8749078 budget=300 ms detect_latency=4728 us
+wdog: DEPARTED pid=8744980 (close path; was in good standing)
+wdog: DEPARTED pid=8749078 (close path; was in good standing)
+wdog: REGISTER pid=8753172 budget=500 ms
+wdog: DEPARTED pid=8732693 (close path; was in good standing)
+wdog: REGISTER pid=8761365 budget=500 ms
+wdog: REGISTER pid=8761366 budget=300 ms
+wdog: DEPARTED pid=8753172 (close path; was in good standing)
+wdog: REGISTER pid=8765460 budget=200 ms
+wdog: DEPARTED pid=8761366 (close path; was in good standing)
+wdog: REGISTER pid=8769558 budget=500 ms
+wdog: DEPARTED pid=8765460 (close path; was in good standing)
+wdog: DEPARTED pid=8761365 (close path; was in good standing)
+wdog: REGISTER pid=8777748 budget=500 ms
+wdog: DEPARTED pid=8769558 (close path; was in good standing)
+wdog: REGISTER pid=8781845 budget=500 ms
+wdog: REGISTER pid=8781846 budget=200 ms
+wdog: DEPARTED pid=8777748 (close path; was in good standing)
+wdog: REGISTER pid=8785940 budget=200 ms
+wdog: DEPARTED pid=8781845 (close path; was in good standing)
+wdog: REGISTER pid=8790037 budget=200 ms
+wdog: MISS pid=8790037 budget=200 ms detect_latency=3896 us
+wdog: REGISTER pid=8790039 budget=500 ms
+wdog: MISS pid=8790039 budget=500 ms detect_latency=808 us
+wdog: DEPARTED pid=8790037 (close path; was in good standing)
+wdog: DEPARTED pid=8781846 (close path; was in good standing)
+wdog: REGISTER pid=8794133 budget=200 ms
+wdog: DEPARTED pid=8785940 (close path; was in good standing)
+wdog: MISS pid=8794133 budget=200 ms detect_latency=2730 us
+wdog: DEPARTED pid=8790039 (close path; was in good standing)
+wdog: REGISTER pid=8806420 budget=200 ms
+wdog: DEPARTED pid=8794133 (close path; was in good standing)
+wdog: REGISTER pid=8810517 budget=500 ms
+wdog: MISS pid=8810517 budget=500 ms detect_latency=4832 us
+wdog: REGISTER pid=8810518 budget=500 ms
+wdog: MISS pid=8810518 budget=500 ms detect_latency=708 us
+wdog: REGISTER pid=8810519 budget=300 ms
+wdog: DEPARTED pid=8810517 (close path; was in good standing)
+wdog: REGISTER pid=8814613 budget=300 ms
+wdog: DEPARTED pid=8810518 (close path; was in good standing)
+wdog: DEPARTED pid=8806420 (close path; was in good standing)
+wdog: REGISTER pid=8822804 budget=200 ms
+wdog: DEPARTED pid=8810519 (close path; was in good standing)
+wdog: REGISTER pid=8826902 budget=300 ms
+wdog: MISS pid=8826902 budget=300 ms detect_latency=2748 us
+wdog: DEPARTED pid=8822804 (close path; was in good standing)
+wdog: REGISTER pid=8830996 budget=500 ms
+wdog: DEPARTED pid=8826902 (close path; was in good standing)
+wdog: DEPARTED pid=8814613 (close path; was in good standing)
+wdog: MISS pid=8830996 budget=500 ms detect_latency=1684 us
+wdog: REGISTER pid=8839189 budget=300 ms
+wdog: DEPARTED pid=8830996 (close path; was in good standing)
+wdog: REGISTER pid=8843284 budget=300 ms
+wdog: MISS pid=8843284 budget=300 ms detect_latency=4795 us
+wdog: REGISTER pid=8843286 budget=300 ms
+wdog: DEPARTED pid=8843284 (close path; was in good standing)
+wdog: REGISTER pid=8847380 budget=500 ms
+wdog: DEPARTED pid=8839189 (close path; was in good standing)
+wdog: REGISTER pid=8851477 budget=500 ms
+wdog: MISS pid=8851477 budget=500 ms detect_latency=3906 us
+wdog: DEPARTED pid=8843286 (close path; was in good standing)
+wdog: REGISTER pid=8855574 budget=300 ms
+wdog: DEPARTED pid=8851477 (close path; was in good standing)
+wdog: REGISTER pid=8855575 budget=300 ms
+wdog: DEPARTED pid=8847380 (close path; was in good standing)
+wdog: REGISTER pid=8859669 budget=200 ms
+wdog: MISS pid=8859669 budget=200 ms detect_latency=822 us
+wdog: DEPARTED pid=8855574 (close path; was in good standing)
+wdog: REGISTER pid=8867860 budget=200 ms
+wdog: MISS pid=8867860 budget=200 ms detect_latency=4584 us
+wdog: DEPARTED pid=8855575 (close path; was in good standing)
+wdog: DEPARTED pid=8859669 (close path; was in good standing)
+wdog: REGISTER pid=8876053 budget=300 ms
+wdog: REGISTER pid=8876054 budget=200 ms
+wdog: DEPARTED pid=8867860 (close path; was in good standing)
+wdog: REGISTER pid=8880148 budget=500 ms
+wdog: DEPARTED pid=8876053 (close path; was in good standing)
+wdog: REGISTER pid=8884245 budget=300 ms
+wdog: DEPARTED pid=8880148 (close path; was in good standing)
+wdog: DEPARTED pid=8876054 (close path; was in good standing)
+wdog: REGISTER pid=8892436 budget=500 ms
+wdog: DEPARTED pid=8884245 (close path; was in good standing)
+wdog: REGISTER pid=8896533 budget=300 ms
+wdog: REGISTER pid=8896534 budget=200 ms
+wdog: DEPARTED pid=8892436 (close path; was in good standing)
+wdog: DEPARTED pid=8896533 (close path; was in good standing)
+wdog: REGISTER pid=8904724 budget=300 ms
+wdog: REGISTER pid=8904725 budget=300 ms
+wdog: DEPARTED pid=8896534 (close path; was in good standing)
+wdog: REGISTER pid=8908822 budget=300 ms
+wdog: DEPARTED pid=8904724 (close path; was in good standing)
+wdog: REGISTER pid=8912916 budget=200 ms
+wdog: REGISTER pid=8912919 budget=300 ms
+wdog: DEPARTED pid=8912916 (close path; was in good standing)
+wdog: DEPARTED pid=8908822 (close path; was in good standing)
+wdog: REGISTER pid=8921108 budget=300 ms
+wdog: DEPARTED pid=8912919 (close path; was in good standing)
+wdog: REGISTER pid=8925206 budget=500 ms
+wdog: DEPARTED pid=8904725 (close path; was in good standing)
+wdog: MISS pid=8925206 budget=500 ms detect_latency=439 us
+wdog: REGISTER pid=8929301 budget=200 ms
+wdog: MISS pid=8929301 budget=200 ms detect_latency=273 us
+wdog: REGISTER pid=8929303 budget=300 ms
+wdog: DEPARTED pid=8925206 (close path; was in good standing)
+wdog: REGISTER pid=8933398 budget=200 ms
+wdog: DEPARTED pid=8929301 (close path; was in good standing)
+wdog: DEPARTED pid=8921108 (close path; was in good standing)
+wdog: REGISTER pid=8941588 budget=200 ms
+wdog: REGISTER pid=8941589 budget=500 ms
+wdog: DEPARTED pid=8929303 (close path; was in good standing)
+wdog: REGISTER pid=8945687 budget=200 ms
+wdog: DEPARTED pid=8933398 (close path; was in good standing)
+wdog: DEPARTED pid=8941588 (close path; was in good standing)
+wdog: REGISTER pid=8953876 budget=500 ms
+wdog: REGISTER pid=8953878 budget=500 ms
+wdog: DEPARTED pid=8941589 (close path; was in good standing)
+wdog: MISS pid=8953878 budget=500 ms detect_latency=4784 us
+wdog: DEPARTED pid=8953876 (close path; was in good standing)
+wdog: DEPARTED pid=8953878 (close path; was in good standing)
+wdog: DEPARTED pid=8945687 (close path; was in good standing)
+Terminated 
