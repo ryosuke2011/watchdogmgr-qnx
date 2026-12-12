@@ -47,3 +47,8 @@
 - **EXTENDED**: chaos soak 120 s/147 spawns -> 2 x 600 s / 1,024 spawns (361 hangers, 361 misses, missed/false/duplicate all 0, departures 1,024/1,024). Detection-latency distribution over 361 misses: p50 ~2.7 ms, p95 ~4.85 ms, max 5,985 us.
 - **EXTENDED**: swarm 32 -> 64 clients (manager capacity), 16 hangers, exact accounting; Forge chaos lengthened to 180 s (220 spawned, 81/81, 0 errors). Forge 10/10 PASS.
 - **REMAINING**: no embedding into a larger system yet (evidence-of-impact gap the audit named is unchanged); small, high-quality systems piece by design; not yet submitted.
+
+## Wave 2026-12-13 — status
+- **INTEGRATION DONE**: `examples/telemetry_service.c` - a realistic telemetry-gateway service supervising itself through the public contract, run in the guest (tests/run_integration.sh, all 7 checks PASS). Healthy 64 feeds / 0 misses; 2 s injected stall -> exactly 1 miss (2,927 us) + recovery; SIGKILL -> close-path departure. Controlled injection: 30 stalls (200/300/500 ms budgets) -> exactly 30 misses, 10 healthy controls -> 0; latency n=30 p50 2,472 us / max 5,502 us. Raw logs in verification/integration-2026-12-13*. The audit's "[ ] publish raw logs" item is closed by the Raw evidence index in RESULTS.md.
+- **KING-PATTERN SECTIONS ADDED** (per KING-PATTERNS-2026-12-13): README now has Judging criteria at a glance, Architecture (Mermaid), Who it is for, Video guide, Evidence of QNX use (API -> source table), How AI was used, Limits stated plainly, and Check-it links on the quantitative claims. Devpost mirror text: qnx-submission-prep/watchdog-devpost-additions-2026-12-13.md.
+- **REMAINING**: external adopters still zero (stated plainly in README Limits); Devpost additions not yet applied (browser step, parent task).

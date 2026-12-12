@@ -1,0 +1,86 @@
+=== INTEGRATION A: healthy telemetry service (8 s, budget 500 ms) ===
+TELEMETRY pid=696336 service start budget=500 ms cycle=125 ms run=8 s
+TELEMETRY pid=696336 t=1139 ms cycles=10 feeds=10
+TELEMETRY pid=696336 t=2408 ms cycles=20 feeds=20
+TELEMETRY pid=696336 t=3670 ms cycles=30 feeds=30
+--- cat /dev/wdog (mid-run) ---
+WatchdogMgr supervision table (tick 5 ms)
+registered=1 feeds=33 misses=0 vanished=0 worst_detect=0 us
+pid=696336 budget=500 ms feeds=33 state=ok remain=490 ms
+TELEMETRY pid=696336 t=4932 ms cycles=40 feeds=40
+TELEMETRY pid=696336 t=6193 ms cycles=50 feeds=50
+TELEMETRY pid=696336 t=7454 ms cycles=60 feeds=60
+TELEMETRY pid=696336 service done cycles=64 feeds=64
+[stats] registered=1 feeds=64 misses=0 vanished=1 worst_detect=0 us active=0
+INTEGRATION-RESULT: PASS A-healthy-no-miss
+INTEGRATION-RESULT: PASS A-departure-accounted
+=== INTEGRATION B: service stalls 2 s at cycle 20, recovers ===
+TELEMETRY pid=802832 service start budget=500 ms cycle=125 ms run=8 s
+TELEMETRY pid=802832 t=1138 ms cycles=10 feeds=10
+TELEMETRY pid=802832 stall injected at cycle 20 (blocking 2000 ms)
+TELEMETRY pid=802832 stall over, resuming work
+TELEMETRY pid=802832 t=4402 ms cycles=20 feeds=20
+TELEMETRY pid=802832 t=5663 ms cycles=30 feeds=30
+TELEMETRY pid=802832 t=6924 ms cycles=40 feeds=40
+TELEMETRY pid=802832 service done cycles=48 feeds=48
+[stats] registered=1 feeds=48 misses=1 vanished=1 worst_detect=2927 us active=0
+INTEGRATION-RESULT: PASS B-exactly-one-miss
+wdog: MISS pid=802832 budget=500 ms detect_latency=2927 us
+=== INTEGRATION C: service killed -9 mid-run ===
+TELEMETRY pid=892944 service start budget=500 ms cycle=125 ms run=60 s
+TELEMETRY pid=892944 t=1139 ms cycles=10 feeds=10
+TELEMETRY pid=892944 t=2400 ms cycles=20 feeds=20
+[stats] registered=1 feeds=24 misses=0 vanished=1 worst_detect=0 us active=0
+INTEGRATION-RESULT: PASS C-close-path-departure
+wdog: DEPARTED pid=892944 (close path; was in good standing)
+=== INTEGRATION D: controlled deadline injection ===
+--- 10 healthy controls (budget 300 ms, no stall) ---
+TRIAL pid=991248 budget=300 ms stall=0 ms done
+TRIAL pid=999440 budget=300 ms stall=0 ms done
+TRIAL pid=1007632 budget=300 ms stall=0 ms done
+TRIAL pid=1015824 budget=300 ms stall=0 ms done
+TRIAL pid=1024016 budget=300 ms stall=0 ms done
+TRIAL pid=1032208 budget=300 ms stall=0 ms done
+TRIAL pid=1040400 budget=300 ms stall=0 ms done
+TRIAL pid=1048592 budget=300 ms stall=0 ms done
+TRIAL pid=1056784 budget=300 ms stall=0 ms done
+TRIAL pid=1064976 budget=300 ms stall=0 ms done
+control misses: 0
+--- 30 stall trials (budgets 200/300/500 ms x 10, stall 1200 ms) ---
+TRIAL pid=1081360 budget=200 ms stall=1200 ms done
+TRIAL pid=1089552 budget=200 ms stall=1200 ms done
+TRIAL pid=1097744 budget=200 ms stall=1200 ms done
+TRIAL pid=1105936 budget=200 ms stall=1200 ms done
+TRIAL pid=1114128 budget=200 ms stall=1200 ms done
+TRIAL pid=1122320 budget=200 ms stall=1200 ms done
+TRIAL pid=1130512 budget=200 ms stall=1200 ms done
+TRIAL pid=1138704 budget=200 ms stall=1200 ms done
+TRIAL pid=1146896 budget=200 ms stall=1200 ms done
+TRIAL pid=1155088 budget=200 ms stall=1200 ms done
+TRIAL pid=1163280 budget=300 ms stall=1200 ms done
+TRIAL pid=1171472 budget=300 ms stall=1200 ms done
+TRIAL pid=1179664 budget=300 ms stall=1200 ms done
+TRIAL pid=1187856 budget=300 ms stall=1200 ms done
+TRIAL pid=1196048 budget=300 ms stall=1200 ms done
+TRIAL pid=1204240 budget=300 ms stall=1200 ms done
+TRIAL pid=1212432 budget=300 ms stall=1200 ms done
+TRIAL pid=1220624 budget=300 ms stall=1200 ms done
+TRIAL pid=1228816 budget=300 ms stall=1200 ms done
+TRIAL pid=1237008 budget=300 ms stall=1200 ms done
+TRIAL pid=1245200 budget=500 ms stall=1200 ms done
+TRIAL pid=1253392 budget=500 ms stall=1200 ms done
+TRIAL pid=1261584 budget=500 ms stall=1200 ms done
+TRIAL pid=1269776 budget=500 ms stall=1200 ms done
+TRIAL pid=1277968 budget=500 ms stall=1200 ms done
+TRIAL pid=1286160 budget=500 ms stall=1200 ms done
+TRIAL pid=1294352 budget=500 ms stall=1200 ms done
+TRIAL pid=1302544 budget=500 ms stall=1200 ms done
+TRIAL pid=1310736 budget=500 ms stall=1200 ms done
+TRIAL pid=1318928 budget=500 ms stall=1200 ms done
+[stats] registered=40 feeds=120 misses=30 vanished=40 worst_detect=5502 us active=0
+total miss events: 30 (controls contributed 0)
+INTEGRATION-RESULT: PASS D-controls-no-false-miss
+INTEGRATION-RESULT: PASS D-30-stalls-30-misses
+--- detection latency distribution (us, all MISS lines) ---
+INJECT-LAT n=30 min=164 p50=2472 p95=4609 p99=4695 max=5502 mean=2676
+=== INTEGRATION DONE ===

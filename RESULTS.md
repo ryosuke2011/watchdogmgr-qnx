@@ -110,6 +110,58 @@ accounted. The latency distribution is what the 5 ms manager
 tick predicts: median ~2.7 ms (half a tick), p99 at one tick,
 worst case one tick plus scheduling jitter under QEMU.
 
+## Integration (2026-12-13): a realistic service supervising itself
+
+The phases above test the manager with test clients. This run
+tests the *integration claim*: a realistic worker service -
+`examples/telemetry_service.c`, a telemetry-gateway style loop
+that drains a sample buffer, reduces it, and feeds once per
+completed work cycle - supervises itself through the public
+three-call contract while it works. The feed is tied to work
+completion, not to a timer: if the work stalls, the feeds stop.
+Driver: `tests/run_integration.sh`. Raw output:
+`verification/integration-2026-12-13.out`; manager logs:
+`verification/integration-2026-12-13-wdog{A,B,C,D}.log`.
+All seven INTEGRATION-RESULT checks PASS.
+
+| Phase | Scenario | Observed |
+|-------|----------|----------|
+| A | healthy service, 8 s, budget 500 ms, feed per work cycle (~125 ms) | 64 cycles, 64 feeds, **misses=0**, departure accounted (vanished=1). Mid-run `cat /dev/wdog`: `registered=1 feeds=33 misses=0`, the service listed `state=ok remain=490 ms` |
+| B | same service, one 2,000 ms block injected at cycle 20 (stuck call) | **exactly 1 miss**, detection latency **2,927 us**; the service then recovered, finished all 48 cycles, departed in good standing |
+| C | same service, `kill -9` at ~3 s | **DEPARTED via the OCB close path**, vanished=1, misses=0, no goodbye of any kind |
+| D | controlled injection: 10 healthy controls (300 ms, no stall) + 30 stall trials (budgets 200/300/500 ms x 10, stall 1,200 ms) | controls: **0 misses**. stalls: **exactly 30 misses** (one per trial). Totals: registered=40, feeds=120, misses=30, vanished=40 |
+
+Detection latency over the 30 injected misses (deadline expiry
+to the tick that records it; the 5 ms tick bounds it):
+
+| n | min | p50 | p95 | p99 | max | mean |
+|---|-----|-----|-----|-----|-----|------|
+| 30 | 164 us | 2,472 us | 4,609 us | 4,695 us | 5,502 us | 2,676 us |
+
+The max sits one tick (5 ms) plus QEMU scheduling jitter past
+the deadline, the same shape as the soak distribution above -
+two independent measurement rigs agree on the latency model.
+
+## Raw evidence index (recount it yourself)
+
+Every number in this file and in the README traces to a raw
+artifact committed in this repository:
+
+| Claim | Raw artifact |
+|-------|--------------|
+| Phase 1-3 (scripted / swarm 32 / chaos 120 s) | `forge-report/report.html`, `forge-report/report.json` (Forge gate transcript, 10/10 PASS) |
+| Swarm at 64 clients, chaos 180 s | `forge-report/report.json` (Forge gate transcript committed in this repo: swarm-peak-64-clients and the four chaos checks, all PASS) |
+| Extended soak, seed 777001 | `verification/soak-777001.out` (driver FATE lines), `verification/soak-777001-wdog.log` (manager log) |
+| Extended soak, seed 424242 | `verification/soak-424242.out`, `verification/soak-424242-wdog.log` |
+| Soak aggregates + latency percentiles | `verification/soak-results.json` (produced by `tests/run_soak.py` from the raw logs) |
+| Integration phases A-D (2026-12-13) | `verification/integration-2026-12-13.out`, `verification/integration-2026-12-13-wdog{A,B,C,D}.log` |
+
+Recount example: the soak's miss events are the
+`wdog: MISS pid=...` lines in each `soak-*-wdog.log`
+(`grep -c "MISS pid="`), the ground truth is the `FATE` lines
+in the matching `.out`, and `tests/run_soak.py` is the exact
+reconciliation code that produced the table above.
+
 ## Bugs found by the guest tests (and fixed)
 1. Timer pulse never arrived: SIGEV_PULSE_INIT was given the
    channel id where a *connection* id is required. Fixed with
