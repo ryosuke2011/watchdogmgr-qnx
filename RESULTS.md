@@ -190,6 +190,19 @@ scheduling stalls while hundreds of clients wake on the same
 is expected to shrink; in this guest it is measured, not
 hidden: worst case 66 ms at 256 clients.
 
+![Swarm misses: measured equals expected (32/48/64) at 128/192/256 clients, duplicates 0](verification/scale-swarm-misses.png)
+
+*Measured misses vs expected misses (hangers = clients/4) at
+128 / 192 / 256 simultaneous clients, from
+`verification/scale-results.json`: exact at every size, zero
+duplicate detections.*
+
+![Detection latency vs swarm size: p50 stays ~3 ms, p95 and max grow at 256 clients](verification/scale-latency.png)
+
+*Detection latency percentiles vs swarm size, same source:
+the median does not move (~3 ms), the tail does (max 66.2 ms
+at 256 clients in this 2-vCPU QEMU guest).*
+
 ### Long soak: 1,800 s chaos, seed 31337001
 
 One continuous 1,800 s run (3x the previous 600 s runs),
