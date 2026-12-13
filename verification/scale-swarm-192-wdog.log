@@ -1,0 +1,435 @@
+
+wdog: supervising at /dev/wdog (tick 5 ms)
+wdog: REGISTER pid=4534291 budget=300 ms
+wdog: REGISTER pid=4534293 budget=300 ms
+wdog: REGISTER pid=4534294 budget=300 ms
+wdog: REGISTER pid=4534295 budget=300 ms
+wdog: REGISTER pid=4534296 budget=300 ms
+wdog: REGISTER pid=4534297 budget=300 ms
+wdog: REGISTER pid=4534298 budget=300 ms
+wdog: REGISTER pid=4534299 budget=300 ms
+wdog: REGISTER pid=4534300 budget=300 ms
+wdog: REGISTER pid=4534301 budget=300 ms
+wdog: REGISTER pid=4534302 budget=300 ms
+wdog: REGISTER pid=4534303 budget=300 ms
+wdog: REGISTER pid=4534304 budget=300 ms
+wdog: REGISTER pid=4534305 budget=300 ms
+wdog: REGISTER pid=4534306 budget=300 ms
+wdog: REGISTER pid=4534307 budget=300 ms
+wdog: REGISTER pid=4534308 budget=300 ms
+wdog: REGISTER pid=4534309 budget=300 ms
+wdog: REGISTER pid=4534310 budget=300 ms
+wdog: REGISTER pid=4534311 budget=300 ms
+wdog: REGISTER pid=4534312 budget=300 ms
+wdog: REGISTER pid=4534313 budget=300 ms
+wdog: REGISTER pid=4534314 budget=300 ms
+wdog: REGISTER pid=4534315 budget=300 ms
+wdog: REGISTER pid=4534316 budget=300 ms
+wdog: REGISTER pid=4534317 budget=300 ms
+wdog: REGISTER pid=4534318 budget=300 ms
+wdog: REGISTER pid=4534319 budget=300 ms
+wdog: REGISTER pid=4534320 budget=300 ms
+wdog: REGISTER pid=4534321 budget=300 ms
+wdog: REGISTER pid=4534322 budget=300 ms
+wdog: REGISTER pid=4534323 budget=300 ms
+wdog: REGISTER pid=4534324 budget=300 ms
+wdog: REGISTER pid=4534325 budget=300 ms
+wdog: REGISTER pid=4534326 budget=300 ms
+wdog: REGISTER pid=4534327 budget=300 ms
+wdog: REGISTER pid=4534328 budget=300 ms
+wdog: REGISTER pid=4534329 budget=300 ms
+wdog: REGISTER pid=4534330 budget=300 ms
+wdog: REGISTER pid=4534331 budget=300 ms
+wdog: REGISTER pid=4534332 budget=300 ms
+wdog: REGISTER pid=4534333 budget=300 ms
+wdog: REGISTER pid=4534334 budget=300 ms
+wdog: REGISTER pid=4534335 budget=300 ms
+wdog: REGISTER pid=4534336 budget=300 ms
+wdog: REGISTER pid=4534337 budget=300 ms
+wdog: REGISTER pid=4534338 budget=300 ms
+wdog: REGISTER pid=4534340 budget=300 ms
+wdog: REGISTER pid=4534339 budget=300 ms
+wdog: REGISTER pid=4534341 budget=300 ms
+wdog: REGISTER pid=4534342 budget=300 ms
+wdog: REGISTER pid=4534343 budget=300 ms
+wdog: REGISTER pid=4534344 budget=300 ms
+wdog: REGISTER pid=4534345 budget=300 ms
+wdog: REGISTER pid=4534346 budget=300 ms
+wdog: REGISTER pid=4534347 budget=300 ms
+wdog: REGISTER pid=4534348 budget=300 ms
+wdog: REGISTER pid=4534349 budget=300 ms
+wdog: REGISTER pid=4534350 budget=300 ms
+wdog: REGISTER pid=4534351 budget=300 ms
+wdog: REGISTER pid=4534352 budget=300 ms
+wdog: REGISTER pid=4534353 budget=300 ms
+wdog: REGISTER pid=4534354 budget=300 ms
+wdog: REGISTER pid=4534355 budget=300 ms
+wdog: REGISTER pid=4534356 budget=300 ms
+wdog: REGISTER pid=4534357 budget=300 ms
+wdog: REGISTER pid=4534358 budget=300 ms
+wdog: REGISTER pid=4534359 budget=300 ms
+wdog: REGISTER pid=4534360 budget=300 ms
+wdog: REGISTER pid=4534361 budget=300 ms
+wdog: REGISTER pid=4534362 budget=300 ms
+wdog: REGISTER pid=4534363 budget=300 ms
+wdog: REGISTER pid=4534364 budget=300 ms
+wdog: REGISTER pid=4534365 budget=300 ms
+wdog: REGISTER pid=4534366 budget=300 ms
+wdog: REGISTER pid=4534367 budget=300 ms
+wdog: REGISTER pid=4534368 budget=300 ms
+wdog: REGISTER pid=4534369 budget=300 ms
+wdog: REGISTER pid=4534370 budget=300 ms
+wdog: REGISTER pid=4534371 budget=300 ms
+wdog: REGISTER pid=4534372 budget=300 ms
+wdog: REGISTER pid=4534373 budget=300 ms
+wdog: REGISTER pid=4534374 budget=300 ms
+wdog: REGISTER pid=4534375 budget=300 ms
+wdog: REGISTER pid=4534376 budget=300 ms
+wdog: REGISTER pid=4534377 budget=300 ms
+wdog: REGISTER pid=4534378 budget=300 ms
+wdog: REGISTER pid=4534379 budget=300 ms
+wdog: REGISTER pid=4534380 budget=300 ms
+wdog: REGISTER pid=4534381 budget=300 ms
+wdog: REGISTER pid=4534382 budget=300 ms
+wdog: REGISTER pid=4534383 budget=300 ms
+wdog: REGISTER pid=4534384 budget=300 ms
+wdog: REGISTER pid=4534385 budget=300 ms
+wdog: REGISTER pid=4534386 budget=300 ms
+wdog: REGISTER pid=4534387 budget=300 ms
+wdog: REGISTER pid=4534388 budget=300 ms
+wdog: REGISTER pid=4534389 budget=300 ms
+wdog: REGISTER pid=4534390 budget=300 ms
+wdog: REGISTER pid=4534391 budget=300 ms
+wdog: REGISTER pid=4534392 budget=300 ms
+wdog: REGISTER pid=4534393 budget=300 ms
+wdog: REGISTER pid=4534394 budget=300 ms
+wdog: REGISTER pid=4534395 budget=300 ms
+wdog: REGISTER pid=4534396 budget=300 ms
+wdog: REGISTER pid=4534397 budget=300 ms
+wdog: REGISTER pid=4534398 budget=300 ms
+wdog: REGISTER pid=4534399 budget=300 ms
+wdog: REGISTER pid=4534400 budget=300 ms
+wdog: REGISTER pid=4534401 budget=300 ms
+wdog: REGISTER pid=4534402 budget=300 ms
+wdog: REGISTER pid=4534403 budget=300 ms
+wdog: REGISTER pid=4534404 budget=300 ms
+wdog: REGISTER pid=4534405 budget=300 ms
+wdog: REGISTER pid=4534406 budget=300 ms
+wdog: REGISTER pid=4534407 budget=300 ms
+wdog: REGISTER pid=4534408 budget=300 ms
+wdog: REGISTER pid=4534409 budget=300 ms
+wdog: REGISTER pid=4534410 budget=300 ms
+wdog: REGISTER pid=4534411 budget=300 ms
+wdog: REGISTER pid=4534412 budget=300 ms
+wdog: REGISTER pid=4534413 budget=300 ms
+wdog: REGISTER pid=4534414 budget=300 ms
+wdog: REGISTER pid=4534415 budget=300 ms
+wdog: REGISTER pid=4534416 budget=300 ms
+wdog: REGISTER pid=4534417 budget=300 ms
+wdog: REGISTER pid=4534418 budget=300 ms
+wdog: REGISTER pid=4534419 budget=300 ms
+wdog: REGISTER pid=4534420 budget=300 ms
+wdog: REGISTER pid=4534421 budget=300 ms
+wdog: REGISTER pid=4534422 budget=300 ms
+wdog: REGISTER pid=4534423 budget=300 ms
+wdog: REGISTER pid=4534424 budget=300 ms
+wdog: REGISTER pid=4534425 budget=300 ms
+wdog: REGISTER pid=4534426 budget=300 ms
+wdog: REGISTER pid=4534427 budget=300 ms
+wdog: REGISTER pid=4534428 budget=300 ms
+wdog: REGISTER pid=4534429 budget=300 ms
+wdog: REGISTER pid=4534430 budget=300 ms
+wdog: REGISTER pid=4534431 budget=300 ms
+wdog: REGISTER pid=4534432 budget=300 ms
+wdog: REGISTER pid=4534433 budget=300 ms
+wdog: REGISTER pid=4534434 budget=300 ms
+wdog: REGISTER pid=4534435 budget=300 ms
+wdog: REGISTER pid=4534436 budget=300 ms
+wdog: REGISTER pid=4534437 budget=300 ms
+wdog: REGISTER pid=4534438 budget=300 ms
+wdog: REGISTER pid=4534439 budget=300 ms
+wdog: REGISTER pid=4534440 budget=300 ms
+wdog: REGISTER pid=4534441 budget=300 ms
+wdog: REGISTER pid=4534442 budget=300 ms
+wdog: REGISTER pid=4534443 budget=300 ms
+wdog: REGISTER pid=4534444 budget=300 ms
+wdog: REGISTER pid=4534445 budget=300 ms
+wdog: REGISTER pid=4534446 budget=300 ms
+wdog: REGISTER pid=4534447 budget=300 ms
+wdog: REGISTER pid=4534448 budget=300 ms
+wdog: REGISTER pid=4534449 budget=300 ms
+wdog: REGISTER pid=4534450 budget=300 ms
+wdog: REGISTER pid=4534451 budget=300 ms
+wdog: REGISTER pid=4534452 budget=300 ms
+wdog: REGISTER pid=4534453 budget=300 ms
+wdog: REGISTER pid=4534454 budget=300 ms
+wdog: REGISTER pid=4534455 budget=300 ms
+wdog: REGISTER pid=4534456 budget=300 ms
+wdog: REGISTER pid=4534457 budget=300 ms
+wdog: REGISTER pid=4534458 budget=300 ms
+wdog: REGISTER pid=4534459 budget=300 ms
+wdog: REGISTER pid=4534460 budget=300 ms
+wdog: REGISTER pid=4534461 budget=300 ms
+wdog: REGISTER pid=4534462 budget=300 ms
+wdog: REGISTER pid=4534463 budget=300 ms
+wdog: REGISTER pid=4534464 budget=300 ms
+wdog: REGISTER pid=4534465 budget=300 ms
+wdog: REGISTER pid=4534466 budget=300 ms
+wdog: REGISTER pid=4534467 budget=300 ms
+wdog: REGISTER pid=4534468 budget=300 ms
+wdog: REGISTER pid=4534469 budget=300 ms
+wdog: REGISTER pid=4534470 budget=300 ms
+wdog: REGISTER pid=4534471 budget=300 ms
+wdog: REGISTER pid=4534472 budget=300 ms
+wdog: REGISTER pid=4534473 budget=300 ms
+wdog: REGISTER pid=4534474 budget=300 ms
+wdog: REGISTER pid=4534475 budget=300 ms
+wdog: REGISTER pid=4534476 budget=300 ms
+wdog: REGISTER pid=4534477 budget=300 ms
+wdog: REGISTER pid=4534478 budget=300 ms
+wdog: REGISTER pid=4534479 budget=300 ms
+wdog: REGISTER pid=4534480 budget=300 ms
+wdog: REGISTER pid=4534481 budget=300 ms
+wdog: REGISTER pid=4534482 budget=300 ms
+wdog: REGISTER pid=4534483 budget=300 ms
+wdog: MISS pid=4534294 budget=300 ms detect_latency=1686 us
+wdog: MISS pid=4534291 budget=300 ms detect_latency=3147 us
+wdog: MISS pid=4534296 budget=300 ms detect_latency=1292 us
+wdog: MISS pid=4534297 budget=300 ms detect_latency=4991 us
+wdog: MISS pid=4534295 budget=300 ms detect_latency=2116 us
+wdog: MISS pid=4534293 budget=300 ms detect_latency=34 us
+wdog: MISS pid=4534299 budget=300 ms detect_latency=3348 us
+wdog: MISS pid=4534298 budget=300 ms detect_latency=4233 us
+wdog: MISS pid=4534300 budget=300 ms detect_latency=2191 us
+wdog: MISS pid=4534304 budget=300 ms detect_latency=3288 us
+wdog: MISS pid=4534303 budget=300 ms detect_latency=1509 us
+wdog: MISS pid=4534307 budget=300 ms detect_latency=1177 us
+wdog: MISS pid=4534306 budget=300 ms detect_latency=524 us
+wdog: MISS pid=4534301 budget=300 ms detect_latency=42213 us
+wdog: MISS pid=4534302 budget=300 ms detect_latency=42193 us
+wdog: MISS pid=4534305 budget=300 ms detect_latency=42235 us
+wdog: MISS pid=4534310 budget=300 ms detect_latency=40355 us
+wdog: MISS pid=4534308 budget=300 ms detect_latency=4110 us
+wdog: MISS pid=4534309 budget=300 ms detect_latency=3469 us
+wdog: MISS pid=4534312 budget=300 ms detect_latency=3890 us
+wdog: MISS pid=4534313 budget=300 ms detect_latency=3799 us
+wdog: MISS pid=4534314 budget=300 ms detect_latency=4134 us
+wdog: MISS pid=4534316 budget=300 ms detect_latency=3915 us
+wdog: MISS pid=4534317 budget=300 ms detect_latency=73 us
+wdog: MISS pid=4534311 budget=300 ms detect_latency=5369 us
+wdog: MISS pid=4534315 budget=300 ms detect_latency=5380 us
+wdog: MISS pid=4534320 budget=300 ms detect_latency=2135 us
+wdog: MISS pid=4534318 budget=300 ms detect_latency=2522 us
+wdog: MISS pid=4534319 budget=300 ms detect_latency=2342 us
+wdog: MISS pid=4534321 budget=300 ms detect_latency=52151 us
+wdog: MISS pid=4534325 budget=300 ms detect_latency=3752 us
+wdog: MISS pid=4534323 budget=300 ms detect_latency=3598 us
+wdog: MISS pid=4534326 budget=300 ms detect_latency=3677 us
+wdog: MISS pid=4534322 budget=300 ms detect_latency=343 us
+wdog: MISS pid=4534324 budget=300 ms detect_latency=415 us
+wdog: MISS pid=4534327 budget=300 ms detect_latency=5531 us
+wdog: MISS pid=4534328 budget=300 ms detect_latency=5441 us
+wdog: MISS pid=4534330 budget=300 ms detect_latency=5301 us
+wdog: MISS pid=4534331 budget=300 ms detect_latency=5249 us
+wdog: MISS pid=4534333 budget=300 ms detect_latency=2076 us
+wdog: MISS pid=4534334 budget=300 ms detect_latency=2611 us
+wdog: MISS pid=4534336 budget=300 ms detect_latency=2408 us
+wdog: MISS pid=4534332 budget=300 ms detect_latency=3733 us
+wdog: MISS pid=4534329 budget=300 ms detect_latency=566 us
+wdog: MISS pid=4534337 budget=300 ms detect_latency=4683 us
+wdog: MISS pid=4534335 budget=300 ms detect_latency=4166 us
+wdog: MISS pid=4534338 budget=300 ms detect_latency=1081 us
+wdog: MISS pid=4534339 budget=300 ms detect_latency=3757 us
+wdog: DEPARTED pid=4534291 (close path; was in good standing)
+wdog: DEPARTED pid=4534295 (close path; was in good standing)
+wdog: DEPARTED pid=4534299 (close path; was in good standing)
+wdog: DEPARTED pid=4534296 (close path; was in good standing)
+wdog: DEPARTED pid=4534294 (close path; was in good standing)
+wdog: DEPARTED pid=4534297 (close path; was in good standing)
+wdog: DEPARTED pid=4534298 (close path; was in good standing)
+wdog: DEPARTED pid=4534293 (close path; was in good standing)
+wdog: DEPARTED pid=4534300 (close path; was in good standing)
+wdog: DEPARTED pid=4534304 (close path; was in good standing)
+wdog: DEPARTED pid=4534306 (close path; was in good standing)
+wdog: DEPARTED pid=4534301 (close path; was in good standing)
+wdog: DEPARTED pid=4534305 (close path; was in good standing)
+wdog: DEPARTED pid=4534303 (close path; was in good standing)
+wdog: DEPARTED pid=4534310 (close path; was in good standing)
+wdog: DEPARTED pid=4534302 (close path; was in good standing)
+wdog: DEPARTED pid=4534314 (close path; was in good standing)
+wdog: DEPARTED pid=4534312 (close path; was in good standing)
+wdog: DEPARTED pid=4534308 (close path; was in good standing)
+wdog: DEPARTED pid=4534309 (close path; was in good standing)
+wdog: DEPARTED pid=4534307 (close path; was in good standing)
+wdog: DEPARTED pid=4534315 (close path; was in good standing)
+wdog: DEPARTED pid=4534316 (close path; was in good standing)
+wdog: DEPARTED pid=4534317 (close path; was in good standing)
+wdog: DEPARTED pid=4534311 (close path; was in good standing)
+wdog: DEPARTED pid=4534313 (close path; was in good standing)
+wdog: DEPARTED pid=4534319 (close path; was in good standing)
+wdog: DEPARTED pid=4534318 (close path; was in good standing)
+wdog: DEPARTED pid=4534320 (close path; was in good standing)
+wdog: DEPARTED pid=4534325 (close path; was in good standing)
+wdog: DEPARTED pid=4534321 (close path; was in good standing)
+wdog: DEPARTED pid=4534324 (close path; was in good standing)
+wdog: DEPARTED pid=4534323 (close path; was in good standing)
+wdog: DEPARTED pid=4534326 (close path; was in good standing)
+wdog: DEPARTED pid=4534336 (close path; was in good standing)
+wdog: DEPARTED pid=4534331 (close path; was in good standing)
+wdog: DEPARTED pid=4534322 (close path; was in good standing)
+wdog: DEPARTED pid=4534327 (close path; was in good standing)
+wdog: DEPARTED pid=4534328 (close path; was in good standing)
+wdog: DEPARTED pid=4534332 (close path; was in good standing)
+wdog: DEPARTED pid=4534330 (close path; was in good standing)
+wdog: DEPARTED pid=4534333 (close path; was in good standing)
+wdog: DEPARTED pid=4534334 (close path; was in good standing)
+wdog: DEPARTED pid=4534337 (close path; was in good standing)
+wdog: DEPARTED pid=4534335 (close path; was in good standing)
+wdog: DEPARTED pid=4534329 (close path; was in good standing)
+wdog: DEPARTED pid=4534339 (close path; was in good standing)
+wdog: DEPARTED pid=4534340 (close path; was in good standing)
+wdog: DEPARTED pid=4534338 (close path; was in good standing)
+wdog: DEPARTED pid=4534342 (close path; was in good standing)
+wdog: DEPARTED pid=4534344 (close path; was in good standing)
+wdog: DEPARTED pid=4534351 (close path; was in good standing)
+wdog: DEPARTED pid=4534343 (close path; was in good standing)
+wdog: DEPARTED pid=4534348 (close path; was in good standing)
+wdog: DEPARTED pid=4534350 (close path; was in good standing)
+wdog: DEPARTED pid=4534346 (close path; was in good standing)
+wdog: DEPARTED pid=4534341 (close path; was in good standing)
+wdog: DEPARTED pid=4534347 (close path; was in good standing)
+wdog: DEPARTED pid=4534354 (close path; was in good standing)
+wdog: DEPARTED pid=4534362 (close path; was in good standing)
+wdog: DEPARTED pid=4534355 (close path; was in good standing)
+wdog: DEPARTED pid=4534360 (close path; was in good standing)
+wdog: DEPARTED pid=4534352 (close path; was in good standing)
+wdog: DEPARTED pid=4534364 (close path; was in good standing)
+wdog: DEPARTED pid=4534345 (close path; was in good standing)
+wdog: DEPARTED pid=4534349 (close path; was in good standing)
+wdog: DEPARTED pid=4534353 (close path; was in good standing)
+wdog: DEPARTED pid=4534361 (close path; was in good standing)
+wdog: DEPARTED pid=4534357 (close path; was in good standing)
+wdog: DEPARTED pid=4534358 (close path; was in good standing)
+wdog: DEPARTED pid=4534363 (close path; was in good standing)
+wdog: DEPARTED pid=4534359 (close path; was in good standing)
+wdog: DEPARTED pid=4534367 (close path; was in good standing)
+wdog: DEPARTED pid=4534366 (close path; was in good standing)
+wdog: DEPARTED pid=4534356 (close path; was in good standing)
+wdog: DEPARTED pid=4534365 (close path; was in good standing)
+wdog: DEPARTED pid=4534372 (close path; was in good standing)
+wdog: DEPARTED pid=4534377 (close path; was in good standing)
+wdog: DEPARTED pid=4534374 (close path; was in good standing)
+wdog: DEPARTED pid=4534375 (close path; was in good standing)
+wdog: DEPARTED pid=4534373 (close path; was in good standing)
+wdog: DEPARTED pid=4534368 (close path; was in good standing)
+wdog: DEPARTED pid=4534370 (close path; was in good standing)
+wdog: DEPARTED pid=4534381 (close path; was in good standing)
+wdog: DEPARTED pid=4534379 (close path; was in good standing)
+wdog: DEPARTED pid=4534376 (close path; was in good standing)
+wdog: DEPARTED pid=4534380 (close path; was in good standing)
+wdog: DEPARTED pid=4534371 (close path; was in good standing)
+wdog: DEPARTED pid=4534378 (close path; was in good standing)
+wdog: DEPARTED pid=4534369 (close path; was in good standing)
+wdog: DEPARTED pid=4534387 (close path; was in good standing)
+wdog: DEPARTED pid=4534384 (close path; was in good standing)
+wdog: DEPARTED pid=4534383 (close path; was in good standing)
+wdog: DEPARTED pid=4534382 (close path; was in good standing)
+wdog: DEPARTED pid=4534385 (close path; was in good standing)
+wdog: DEPARTED pid=4534389 (close path; was in good standing)
+wdog: DEPARTED pid=4534394 (close path; was in good standing)
+wdog: DEPARTED pid=4534391 (close path; was in good standing)
+wdog: DEPARTED pid=4534396 (close path; was in good standing)
+wdog: DEPARTED pid=4534386 (close path; was in good standing)
+wdog: DEPARTED pid=4534388 (close path; was in good standing)
+wdog: DEPARTED pid=4534392 (close path; was in good standing)
+wdog: DEPARTED pid=4534390 (close path; was in good standing)
+wdog: DEPARTED pid=4534397 (close path; was in good standing)
+wdog: DEPARTED pid=4534399 (close path; was in good standing)
+wdog: DEPARTED pid=4534393 (close path; was in good standing)
+wdog: DEPARTED pid=4534398 (close path; was in good standing)
+wdog: DEPARTED pid=4534403 (close path; was in good standing)
+wdog: DEPARTED pid=4534402 (close path; was in good standing)
+wdog: DEPARTED pid=4534400 (close path; was in good standing)
+wdog: DEPARTED pid=4534395 (close path; was in good standing)
+wdog: DEPARTED pid=4534408 (close path; was in good standing)
+wdog: DEPARTED pid=4534401 (close path; was in good standing)
+wdog: DEPARTED pid=4534405 (close path; was in good standing)
+wdog: DEPARTED pid=4534406 (close path; was in good standing)
+wdog: DEPARTED pid=4534404 (close path; was in good standing)
+wdog: DEPARTED pid=4534407 (close path; was in good standing)
+wdog: DEPARTED pid=4534416 (close path; was in good standing)
+wdog: DEPARTED pid=4534409 (close path; was in good standing)
+wdog: DEPARTED pid=4534412 (close path; was in good standing)
+wdog: DEPARTED pid=4534411 (close path; was in good standing)
+wdog: DEPARTED pid=4534415 (close path; was in good standing)
+wdog: DEPARTED pid=4534417 (close path; was in good standing)
+wdog: DEPARTED pid=4534413 (close path; was in good standing)
+wdog: DEPARTED pid=4534414 (close path; was in good standing)
+wdog: DEPARTED pid=4534410 (close path; was in good standing)
+wdog: DEPARTED pid=4534418 (close path; was in good standing)
+wdog: DEPARTED pid=4534419 (close path; was in good standing)
+wdog: DEPARTED pid=4534422 (close path; was in good standing)
+wdog: DEPARTED pid=4534423 (close path; was in good standing)
+wdog: DEPARTED pid=4534421 (close path; was in good standing)
+wdog: DEPARTED pid=4534427 (close path; was in good standing)
+wdog: DEPARTED pid=4534428 (close path; was in good standing)
+wdog: DEPARTED pid=4534420 (close path; was in good standing)
+wdog: DEPARTED pid=4534425 (close path; was in good standing)
+wdog: DEPARTED pid=4534424 (close path; was in good standing)
+wdog: DEPARTED pid=4534426 (close path; was in good standing)
+wdog: DEPARTED pid=4534432 (close path; was in good standing)
+wdog: DEPARTED pid=4534430 (close path; was in good standing)
+wdog: DEPARTED pid=4534429 (close path; was in good standing)
+wdog: DEPARTED pid=4534431 (close path; was in good standing)
+wdog: DEPARTED pid=4534434 (close path; was in good standing)
+wdog: DEPARTED pid=4534440 (close path; was in good standing)
+wdog: DEPARTED pid=4534436 (close path; was in good standing)
+wdog: DEPARTED pid=4534433 (close path; was in good standing)
+wdog: DEPARTED pid=4534438 (close path; was in good standing)
+wdog: DEPARTED pid=4534435 (close path; was in good standing)
+wdog: DEPARTED pid=4534442 (close path; was in good standing)
+wdog: DEPARTED pid=4534441 (close path; was in good standing)
+wdog: DEPARTED pid=4534437 (close path; was in good standing)
+wdog: DEPARTED pid=4534439 (close path; was in good standing)
+wdog: DEPARTED pid=4534443 (close path; was in good standing)
+wdog: DEPARTED pid=4534446 (close path; was in good standing)
+wdog: DEPARTED pid=4534444 (close path; was in good standing)
+wdog: DEPARTED pid=4534448 (close path; was in good standing)
+wdog: DEPARTED pid=4534447 (close path; was in good standing)
+wdog: DEPARTED pid=4534449 (close path; was in good standing)
+wdog: DEPARTED pid=4534450 (close path; was in good standing)
+wdog: DEPARTED pid=4534453 (close path; was in good standing)
+wdog: DEPARTED pid=4534452 (close path; was in good standing)
+wdog: DEPARTED pid=4534451 (close path; was in good standing)
+wdog: DEPARTED pid=4534445 (close path; was in good standing)
+wdog: DEPARTED pid=4534455 (close path; was in good standing)
+wdog: DEPARTED pid=4534460 (close path; was in good standing)
+wdog: DEPARTED pid=4534459 (close path; was in good standing)
+wdog: DEPARTED pid=4534464 (close path; was in good standing)
+wdog: DEPARTED pid=4534454 (close path; was in good standing)
+wdog: DEPARTED pid=4534463 (close path; was in good standing)
+wdog: DEPARTED pid=4534462 (close path; was in good standing)
+wdog: DEPARTED pid=4534461 (close path; was in good standing)
+wdog: DEPARTED pid=4534456 (close path; was in good standing)
+wdog: DEPARTED pid=4534458 (close path; was in good standing)
+wdog: DEPARTED pid=4534457 (close path; was in good standing)
+wdog: DEPARTED pid=4534466 (close path; was in good standing)
+wdog: DEPARTED pid=4534465 (close path; was in good standing)
+wdog: DEPARTED pid=4534469 (close path; was in good standing)
+wdog: DEPARTED pid=4534473 (close path; was in good standing)
+wdog: DEPARTED pid=4534474 (close path; was in good standing)
+wdog: DEPARTED pid=4534470 (close path; was in good standing)
+wdog: DEPARTED pid=4534476 (close path; was in good standing)
+wdog: DEPARTED pid=4534467 (close path; was in good standing)
+wdog: DEPARTED pid=4534468 (close path; was in good standing)
+wdog: DEPARTED pid=4534471 (close path; was in good standing)
+wdog: DEPARTED pid=4534475 (close path; was in good standing)
+wdog: DEPARTED pid=4534472 (close path; was in good standing)
+wdog: DEPARTED pid=4534478 (close path; was in good standing)
+wdog: DEPARTED pid=4534477 (close path; was in good standing)
+wdog: DEPARTED pid=4534481 (close path; was in good standing)
+wdog: DEPARTED pid=4534482 (close path; was in good standing)
+wdog: DEPARTED pid=4534480 (close path; was in good standing)
+wdog: DEPARTED pid=4534479 (close path; was in good standing)
+wdog: DEPARTED pid=4534483 (close path; was in good standing)
+Terminated 

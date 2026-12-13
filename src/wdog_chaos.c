@@ -26,7 +26,10 @@
 #include <sys/wait.h>
 #include "wdog.h"
 
-#define MAXKIDS 512
+#define MAXKIDS 2048 /* raised from 512 for the 2026-12-13 long soak:
+                      * at the observed ~0.85 spawns/s, 512 slots capped
+                      * a 600 s run before it elapsed; 2048 leaves room
+                      * for a full 1,800 s run */
 #define MAXACTIVE 12
 
 static void msleep(int ms) {

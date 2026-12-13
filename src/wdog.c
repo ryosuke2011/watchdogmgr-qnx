@@ -18,7 +18,10 @@
 #include <sys/resmgr.h>
 #include "wdog.h"
 
-#define MAX_CLIENTS 64
+#define MAX_CLIENTS 256 /* raised from 64 for the 2026-12-13 scale runs;
+                           * the table is ~48 B per client, so 256 slots
+                           * cost ~12 KB - capacity is a policy choice,
+                           * not a resource limit, at this size */
 #define TICK_NS (5ull * 1000 * 1000) /* 5 ms supervision tick */
 
 typedef struct {

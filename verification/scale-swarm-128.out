@@ -1,0 +1,4 @@
+
+SWARM phase=peak registered=128 active=128 misses=0 feeds=1073
+SWARM phase=afterhang registered=128 active=128 misses=32 feeds=4356 worst_detect_us=43472
+SWARM final registered=128 feeds=7840 misses=32 vanished=128 active=0 worst_detect_us=43472 forks_failed=0

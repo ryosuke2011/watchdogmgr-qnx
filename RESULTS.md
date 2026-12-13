@@ -142,6 +142,103 @@ The max sits one tick (5 ms) plus QEMU scheduling jitter past
 the deadline, the same shape as the soak distribution above -
 two independent measurement rigs agree on the latency model.
 
+## Scale runs (2026-12-13): swarm to 256 clients, 1,800 s soak
+
+Driver `tests/run_scale.py`; raw logs `verification/scale-*`,
+aggregation `verification/scale-results.json`. Two capacity
+constants were raised for these runs, and that is part of the
+record, not a footnote: the manager's client table
+(`MAX_CLIENTS` in `src/wdog.c`) went 64 -> 256 (~48 B per client,
+~12 KB total - at this size the cap was a policy choice, not a
+resource limit), and the chaos driver's kid table
+(`MAXKIDS` in `src/wdog_chaos.c`) went 512 -> 2,048. The swarm
+tool also learned to poll for registration settling instead of
+sleeping a fixed 2 s, and to count its own fork failures.
+
+### Swarm: 128 / 192 / 256 simultaneous clients (hangers = n/4)
+
+Same shape as the canonical runs: budget 300 ms, feed every
+100 ms, the first n/4 clients hang for 1.5 s mid-run.
+
+| Clients | Hangers | Peak (registered / active / misses) | Misses (expected) | Distinct miss pids | Duplicates | Departures accounted | Total feeds | Fork failures |
+|---|---|---|---|---|---|---|---|---|
+| 128 | 32 | 128 / 128 / 0 | **32 (32)** | 32 | 0 | 128 / 128 | 7,840 | 0 |
+| 192 | 48 | 192 / 192 / 0 | **48 (48)** | 48 | 0 | 192 / 192 | 11,760 | 0 |
+| 256 | 64 | 256 / 256 / 0 | **64 (64)** | 64 | 0 | 256 / 256 | 15,680 | 0 |
+
+Completeness is exact at 4x the previous ceiling: every hanger
+missed exactly once, no other client missed, every departure
+accounted through the close path.
+
+Detection latency over the hang misses (from the `MISS` lines
+in each run's manager log):
+
+| Clients | n | min | p50 | p95 | p99 | max | mean |
+|---|---|---|---|---|---|---|---|
+| 128 | 32 | 327 us | 2,742 us | 42,275 us | 42,292 us | 43,472 us | 10,864 us |
+| 192 | 48 | 34 us | 3,598 us | 42,193 us | 42,235 us | 52,151 us | 7,254 us |
+| 256 | 64 | 59 us | 2,969 us | 60,510 us | 62,517 us | 66,207 us | 13,268 us |
+
+The honest caveat: the **median does not move** (~3 ms at every
+size, as the 5 ms tick predicts), but at 128 clients and above
+in this 2-vCPU QEMU guest the **tail degrades**. The late
+detections arrive in clusters of near-equal lateness (e.g. a
+run of 38-66 ms values at 256), the signature of whole-guest
+scheduling stalls while hundreds of clients wake on the same
+100 ms cadence - not of per-client manager cost, which is a
+256-entry table scan per tick. On physical hardware this tail
+is expected to shrink; in this guest it is measured, not
+hidden: worst case 66 ms at 256 clients.
+
+### Long soak: 1,800 s chaos, seed 31337001
+
+One continuous 1,800 s run (3x the previous 600 s runs),
+reconciled pid-by-pid against the driver's FATE ground truth
+with the same code as `tests/run_soak.py`.
+
+| Metric | Value |
+|---|---|
+| spawned | **2,048** (feeders 801, hangers 725, victims 522) |
+| total feeds | 32,833 |
+| miss events recorded | 728 |
+| expected misses (hangers) | 725 |
+| missed detections | **0** |
+| false detections | **3** (see below) |
+| duplicate misses | **0** |
+| departures in manager log | **2,048 / 2,048** (2,047 good standing + 1 had-missed) |
+| detection latency (n=728) | min 12 us, p50 2,806 us, p95 5,649 us, p99 28,507 us, max 66,491 us, mean 3,463 us |
+
+Two qualifications, stated plainly:
+
+1. **The spawn total is driver-capped again.** 2,048 is exactly
+   the raised `MAXKIDS`; the table filled before the 1,800 s
+   elapsed, so the run's second half exercised a draining
+   population rather than fresh spawns. The manager registered
+   all 2,048 - the cap is the driver's, not the manager's.
+2. **The 3 false detections are real, and they are the swarm
+   tail arriving on schedule.** All three are clients with the
+   tightest budget (200 ms) whose own feed loop was stalled
+   past the deadline by guest scheduling: a victim
+   (latency 4,448 us), and two feeders (9,513 us and
+   66,491 us - the run's worst). The manager's deadline
+   semantics fired correctly - no feed arrived within budget -
+   but by the fate-based ground truth these clients were not
+   supposed to miss, so they are recorded here as false
+   detections, not explained away. The 66,491 us feeder exited
+   during its stall, before feeding again; it is the single
+   "had missed" departure, which is why the `vanished`
+   counter (good-standing departures only) reads 2,047 while
+   the log accounts for all 2,048 departures line by line.
+   Zero hangers were missed by the manager in return:
+   725 / 725 detected, none twice.
+
+Operational note: the first attempt at this soak was aborted
+by an environment failure - the QEMU process and later the
+QEMU binary vanished mid-run (the known VM-swap pattern). The
+attempt produced no data and is not counted anywhere above;
+the run was restarted from scratch once the guest was
+restored, and the numbers above are that single clean run.
+
 ## Raw evidence index (recount it yourself)
 
 Every number in this file and in the README traces to a raw
@@ -155,6 +252,9 @@ artifact committed in this repository:
 | Extended soak, seed 424242 | `verification/soak-424242.out`, `verification/soak-424242-wdog.log` |
 | Soak aggregates + latency percentiles | `verification/soak-results.json` (produced by `tests/run_soak.py` from the raw logs) |
 | Integration phases A-D (2026-12-13) | `verification/integration-2026-12-13.out`, `verification/integration-2026-12-13-wdog{A,B,C,D}.log` |
+| Swarm at 128 / 192 / 256 clients (2026-12-13) | `verification/scale-swarm-<n>.out` (SWARM lines), `verification/scale-swarm-<n>-wdog.log` (manager log; latencies are its `MISS` lines) |
+| 1,800 s soak, seed 31337001 | `verification/scale-soak-31337001.out` (driver FATE lines), `verification/scale-soak-31337001-wdog.log` (manager log) |
+| Scale aggregates + latency percentiles | `verification/scale-results.json` (produced by `tests/run_scale.py` from the raw logs) |
 
 Recount example: the soak's miss events are the
 `wdog: MISS pid=...` lines in each `soak-*-wdog.log`

@@ -1,0 +1,172 @@
+09:16 swarm-wdog.log
+drwxr-xr-x   2 root root   4096 2026-12-12 19:27 tests
+-rwxr-xr-x   1 root root  14688 2026-12-13 12:07 wdog
+-rwxr-xr-x   1 root root  13952 2026-12-13 12:07 wdog-chaos
+-rwxr-xr-x   1 root root  13800 2026-12-13 12:07 wdog-client
+-rwxr-xr-x   1 root root  13864 2026-12-12 19:27 wdog-example
+-rwxr-xr-x   1 root root  13792 2026-12-13 12:07 wdog-swarm
+PG-END-DEPLOY rc=0
+
+swarm 128 already recorded, skipping
+swarm 192 already recorded, skipping
+swarm 256 already recorded, skipping
+ak.out; echo "PG-END-""SOAK" rc=$?
+PG-BEGIN-SOAK
+[1] 3743746
+DONE
+CHAOS stats registered=2048 feeds=32833 misses=728 vanished=2047 worst_detect_us=66491 active=0
+CHAOS summary spawned=2048 feeders=801 hangers=725 victims=522 expected_misses=725 duration_s=1800 seed=31337001
+PG-END-SOAK rc=0
+
+soak {"spawned": 2048, "hangers": 725, "miss_events": 728, "missed_detections": 0, "false_detections": 3, "duplicate_misses": 0, "stats": {"registered": 2048, "feeds": 32833, "misses": 728, "vanished": 2047, "worst_detect_us": 66491, "active": 0}, "latency_us": {"n": 728, "min": 12, "p50": 2806, "p95": 5649, "p99": 28507, "max": 66491, "mean": 3463}, "duration_s": 1800, "seed": 31337001}
+{
+  "swarm": {
+    "128": {
+      "swarm_lines": {
+        "phase=peak": {
+          "registered": 128,
+          "active": 128,
+          "misses": 0,
+          "feeds": 1073
+        },
+        "phase=afterhang": {
+          "registered": 128,
+          "active": 128,
+          "misses": 32,
+          "feeds": 4356,
+          "worst_detect_us": 43472
+        },
+        "final": {
+          "registered": 128,
+          "feeds": 7840,
+          "misses": 32,
+          "vanished": 128,
+          "active": 0,
+          "worst_detect_us": 43472,
+          "forks_failed": 0
+        }
+      },
+      "miss_events_in_log": 32,
+      "distinct_miss_pids": 32,
+      "pids_with_multiple_misses": 0,
+      "latency_us": {
+        "n": 32,
+        "min": 327,
+        "p50": 2742,
+        "p95": 42275,
+        "p99": 42292,
+        "max": 43472,
+        "mean": 10864
+      },
+      "requested_clients": 128,
+      "requested_hangers": 32
+    },
+    "192": {
+      "swarm_lines": {
+        "phase=peak": {
+          "registered": 192,
+          "active": 192,
+          "misses": 0,
+          "feeds": 1930
+        },
+        "phase=afterhang": {
+          "registered": 192,
+          "active": 192,
+          "misses": 48,
+          "feeds": 6564,
+          "worst_detect_us": 52151
+        },
+        "final": {
+          "registered": 192,
+          "feeds": 11760,
+          "misses": 48,
+          "vanished": 192,
+          "active": 0,
+          "worst_detect_us": 52151,
+          "forks_failed": 0
+        }
+      },
+      "miss_events_in_log": 48,
+      "distinct_miss_pids": 48,
+      "pids_with_multiple_misses": 0,
+      "latency_us": {
+        "n": 48,
+        "min": 34,
+        "p50": 3598,
+        "p95": 42193,
+        "p99": 42235,
+        "max": 52151,
+        "mean": 7254
+      },
+      "requested_clients": 192,
+      "requested_hangers": 48
+    },
+    "256": {
+      "swarm_lines": {
+        "phase=peak": {
+          "registered": 256,
+          "active": 256,
+          "misses": 0,
+          "feeds": 2859
+        },
+        "phase=afterhang": {
+          "registered": 256,
+          "active": 256,
+          "misses": 64,
+          "feeds": 9297,
+          "worst_detect_us": 66207
+        },
+        "final": {
+          "registered": 256,
+          "feeds": 15680,
+          "misses": 64,
+          "vanished": 256,
+          "active": 0,
+          "worst_detect_us": 66207,
+          "forks_failed": 0
+        }
+      },
+      "miss_events_in_log": 64,
+      "distinct_miss_pids": 64,
+      "pids_with_multiple_misses": 0,
+      "latency_us": {
+        "n": 64,
+        "min": 59,
+        "p50": 2969,
+        "p95": 60510,
+        "p99": 62517,
+        "max": 66207,
+        "mean": 13268
+      },
+      "requested_clients": 256,
+      "requested_hangers": 64
+    }
+  },
+  "soak": {
+    "spawned": 2048,
+    "hangers": 725,
+    "miss_events": 728,
+    "missed_detections": 0,
+    "false_detections": 3,
+    "duplicate_misses": 0,
+    "stats": {
+      "registered": 2048,
+      "feeds": 32833,
+      "misses": 728,
+      "vanished": 2047,
+      "worst_detect_us": 66491,
+      "active": 0
+    },
+    "latency_us": {
+      "n": 728,
+      "min": 12,
+      "p50": 2806,
+      "p95": 5649,
+      "p99": 28507,
+      "max": 66491,
+      "mean": 3463
+    },
+    "duration_s": 1800,
+    "seed": 31337001
+  }
+}
