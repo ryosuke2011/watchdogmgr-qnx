@@ -1,0 +1,54 @@
+{
+  "checks": [
+    [
+      "FAIL",
+      "A-healthy-no-miss"
+    ],
+    [
+      "PASS",
+      "A-departure-accounted"
+    ],
+    [
+      "PASS",
+      "A-monitor-really-monitoring"
+    ],
+    [
+      "FAIL",
+      "B-10-stalls-10-misses"
+    ],
+    [
+      "PASS",
+      "B-monitor-completed-all-trials"
+    ],
+    [
+      "PASS",
+      "C-close-path-departure"
+    ],
+    [
+      "FAIL",
+      "C-no-miss-before-kill"
+    ],
+    [
+      "PASS",
+      "D-unsupervised-invisible"
+    ]
+  ],
+  "lat_line": [
+    "PGINTEG-LAT n=20 min=405 p50=1682 p95=3576 p99=3576 max=4447 mean=1755"
+  ],
+  "phaseB_miss_latency_us": {
+    "n": 20,
+    "min": 405,
+    "p50": 1682,
+    "p95": 3576,
+    "p99": 3576,
+    "max": 4447,
+    "mean": 1755
+  },
+  "phaseA_stats": [
+    "[stats] registered=1 feeds=200 misses=1 vanished=1 worst_detect=1597 us active=0",
+    "[stats] registered=10 feeds=600 misses=20 vanished=10 worst_detect=4447 us active=0",
+    "[stats] registered=1 feeds=40 misses=1 vanished=1 worst_detect=3508 us active=0",
+    "[stats] registered=0 feeds=0 misses=0 vanished=0 worst_detect=0 us active=0"
+  ]
+}

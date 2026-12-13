@@ -1,0 +1,42 @@
+
+wdog: supervising at /dev/wdog (tick 5 ms)
+wdog: REGISTER pid=2416659 budget=300 ms
+wdog: MISS pid=2416659 budget=300 ms detect_latency=405 us
+wdog: MISS pid=2416659 budget=300 ms detect_latency=1679 us
+wdog: DEPARTED pid=2416659 (close path; was in good standing)
+wdog: REGISTER pid=2453523 budget=300 ms
+wdog: MISS pid=2453523 budget=300 ms detect_latency=600 us
+wdog: MISS pid=2453523 budget=300 ms detect_latency=671 us
+wdog: DEPARTED pid=2453523 (close path; was in good standing)
+wdog: REGISTER pid=2490387 budget=300 ms
+wdog: MISS pid=2490387 budget=300 ms detect_latency=1716 us
+wdog: MISS pid=2490387 budget=300 ms detect_latency=1848 us
+wdog: DEPARTED pid=2490387 (close path; was in good standing)
+wdog: REGISTER pid=2527251 budget=300 ms
+wdog: MISS pid=2527251 budget=300 ms detect_latency=698 us
+wdog: MISS pid=2527251 budget=300 ms detect_latency=2156 us
+wdog: DEPARTED pid=2527251 (close path; was in good standing)
+wdog: REGISTER pid=2564115 budget=300 ms
+wdog: MISS pid=2564115 budget=300 ms detect_latency=756 us
+wdog: MISS pid=2564115 budget=300 ms detect_latency=2374 us
+wdog: DEPARTED pid=2564115 (close path; was in good standing)
+wdog: REGISTER pid=2600979 budget=300 ms
+wdog: MISS pid=2600979 budget=300 ms detect_latency=1922 us
+wdog: MISS pid=2600979 budget=300 ms detect_latency=2452 us
+wdog: DEPARTED pid=2600979 (close path; was in good standing)
+wdog: REGISTER pid=2637843 budget=300 ms
+wdog: MISS pid=2637843 budget=300 ms detect_latency=1347 us
+wdog: MISS pid=2637843 budget=300 ms detect_latency=4447 us
+wdog: DEPARTED pid=2637843 (close path; was in good standing)
+wdog: REGISTER pid=2674707 budget=300 ms
+wdog: MISS pid=2674707 budget=300 ms detect_latency=3576 us
+wdog: MISS pid=2674707 budget=300 ms detect_latency=511 us
+wdog: DEPARTED pid=2674707 (close path; was in good standing)
+wdog: REGISTER pid=2711571 budget=300 ms
+wdog: MISS pid=2711571 budget=300 ms detect_latency=1122 us
+wdog: MISS pid=2711571 budget=300 ms detect_latency=2502 us
+wdog: DEPARTED pid=2711571 (close path; was in good standing)
+wdog: REGISTER pid=2748435 budget=300 ms
+wdog: MISS pid=2748435 budget=300 ms detect_latency=2639 us
+wdog: MISS pid=2748435 budget=300 ms detect_latency=1682 us
+wdog: DEPARTED pid=2748435 (close path; was in good standing)

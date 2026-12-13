@@ -142,6 +142,70 @@ The max sits one tick (5 ms) plus QEMU scheduling jitter past
 the deadline, the same shape as the soak distribution above -
 two independent measurement rigs agree on the latency model.
 
+## Cross-project integration (2026-12-14): the manager supervises the PulseGuard patient-monitor core
+
+The integration above supervises a purpose-built example service.
+This run supervises a *real workload from another entry*: the
+patient-monitor core of PulseGuard (a separate submission in this
+same hackathon, Robotics & Medical). Stated plainly: both projects
+are by the same author, so this is a cross-project integration
+demonstration, **not** external adoption, and it is not written
+up as adoption anywhere.
+
+How the monitor was supervised, exactly: `examples/vitals_mon_wdog.c`
+is PulseGuard's `vitals_mon.c` (qnx-pulseguard HEAD f2e9b47) plus
+one marked block, the WDOG SHIM - open `/dev/wdog`, devctl
+REGISTER with a budget, and one `write()` per *processed ECG
+batch* (25 samples = 100 ms of signal), plus its two call sites.
+Deleting the shim block and the two call sites restores the
+PulseGuard file byte-for-byte (verified mechanically when the
+file was produced). The PulseGuard repository itself is
+unmodified; its detector, alarms and statistics are the stock
+code. The generator is PulseGuard's real `ecg-gen`. Activation is
+by environment variable only, so the same binary is the stock
+monitor when the variables are absent. Driver:
+`tests/run_pulseguard.py` (host) running
+`tests/run_pulseguard_integration.sh` in the guest. Raw output:
+`verification/pulseguard-integration-2026-12-14.out`; manager
+logs `verification/pulseguard-integration-2026-12-14-pg{A,B,C,D}-wdog.log`.
+All eight PGINTEG-RESULT checks PASS.
+
+| Phase | Scenario | Observed |
+|-------|----------|----------|
+| A | healthy monitor, 20 s at 72 BPM, budget 500 ms, feed per processed batch | **200 batches processed, 200 feeds, misses=0**, departure accounted (vanished=1). Mid-run `cat /dev/wdog` lists the monitor's own pid: `state=ok remain=433 ms`. The monitor really monitored: FINAL samples=5000 beats=22 **bpm=72.1 alarm=0** |
+| B | 10 stall trials: budget 300 ms, a 1,200 ms processing stall injected at batch 30 of a 6 s run | **exactly 10 MISS events, one per trial** (10 distinct pids), feeds=600 (60 per trial), all 10 monitors recovered and printed FINAL |
+| C | monitor `kill -9` mid-run (~5 s in, 40 feeds in) | **DEPARTED via the OCB close path**, vanished=1, misses=0 - the kill is accounted without any goodbye |
+| D | control: the *unmodified* `vitals-mon` runs 10 s, no supervision | manager sees nothing: **registered=0 feeds=0 misses=0**, while the stock monitor itself completes normally (bpm=72.1) - supervision is opt-in via the contract, and the manager invents no events |
+
+Detection latency over the 10 injected stalls of phase B
+(deadline expiry to the recording tick):
+
+| n | min | p50 | p95 | max | mean |
+|---|-----|-----|-----|-----|------|
+| 10 | 502 us | 1,427 us | 3,536 us | 4,417 us | 1,715 us |
+
+Same shape as every other rig in this file: bounded by the 5 ms
+manager tick, median well under one tick.
+
+The first attempt is part of the record, not edited away
+(preserved as `verification/pulseguard-integration-2026-12-14-attempt1.*`):
+it started the monitor *before* the generator, so the monitor
+registered and then waited ~1 s for its first batch - past the
+300-500 ms budget - and every run recorded exactly one startup
+miss (phase A misses=1; phase B 20 misses = 10 startup + 10
+stall). The manager was right in both attempts: no feed arrived
+inside the budget. The rerun starts `ecg-gen` first - it retries
+the monitor's name for up to 5 s, so the stream is flowing when
+the monitor registers - and the startup misses disappear. The
+lesson is a deployment property of deadline supervision, worth
+stating on the page: supervision arms at registration, so a
+client must register when its work source is live, or feed once
+immediately.
+
+Scope, unchanged: the manager detects and accounts; it does not
+restart the monitor. All of this ran in the 2-vCPU QEMU guest,
+not on hardware.
+
 ## Scale runs (2026-12-13): swarm to 256 clients, 1,800 s soak
 
 Driver `tests/run_scale.py`; raw logs `verification/scale-*`,
@@ -265,6 +329,8 @@ artifact committed in this repository:
 | Extended soak, seed 424242 | `verification/soak-424242.out`, `verification/soak-424242-wdog.log` |
 | Soak aggregates + latency percentiles | `verification/soak-results.json` (produced by `tests/run_soak.py` from the raw logs) |
 | Integration phases A-D (2026-12-13) | `verification/integration-2026-12-13.out`, `verification/integration-2026-12-13-wdog{A,B,C,D}.log` |
+| PulseGuard cross-project integration A-D (2026-12-14) | `verification/pulseguard-integration-2026-12-14.out`, `verification/pulseguard-integration-2026-12-14-pg{A,B,C,D}-wdog.log`, `verification/pulseguard-integration-2026-12-14-results.json` |
+| PulseGuard integration, first attempt (start-order flaw) | `verification/pulseguard-integration-2026-12-14-attempt1.out`, `verification/pulseguard-integration-2026-12-14-attempt1-pg{A,B,C,D}-wdog.log` |
 | Swarm at 128 / 192 / 256 clients (2026-12-13) | `verification/scale-swarm-<n>.out` (SWARM lines), `verification/scale-swarm-<n>-wdog.log` (manager log; latencies are its `MISS` lines) |
 | 1,800 s soak, seed 31337001 | `verification/scale-soak-31337001.out` (driver FATE lines), `verification/scale-soak-31337001-wdog.log` (manager log) |
 | Scale aggregates + latency percentiles | `verification/scale-results.json` (produced by `tests/run_scale.py` from the raw logs) |

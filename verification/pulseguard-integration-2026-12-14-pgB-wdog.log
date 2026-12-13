@@ -1,0 +1,32 @@
+
+wdog: supervising at /dev/wdog (tick 5 ms)
+wdog: REGISTER pid=4014100 budget=300 ms
+wdog: MISS pid=4014100 budget=300 ms detect_latency=1025 us
+wdog: DEPARTED pid=4014100 (close path; was in good standing)
+wdog: REGISTER pid=4050964 budget=300 ms
+wdog: MISS pid=4050964 budget=300 ms detect_latency=1477 us
+wdog: DEPARTED pid=4050964 (close path; was in good standing)
+wdog: REGISTER pid=4087828 budget=300 ms
+wdog: MISS pid=4087828 budget=300 ms detect_latency=634 us
+wdog: DEPARTED pid=4087828 (close path; was in good standing)
+wdog: REGISTER pid=4124692 budget=300 ms
+wdog: MISS pid=4124692 budget=300 ms detect_latency=1528 us
+wdog: DEPARTED pid=4124692 (close path; was in good standing)
+wdog: REGISTER pid=4263956 budget=300 ms
+wdog: MISS pid=4263956 budget=300 ms detect_latency=1427 us
+wdog: DEPARTED pid=4263956 (close path; was in good standing)
+wdog: REGISTER pid=4300820 budget=300 ms
+wdog: MISS pid=4300820 budget=300 ms detect_latency=1679 us
+wdog: DEPARTED pid=4300820 (close path; was in good standing)
+wdog: REGISTER pid=4337684 budget=300 ms
+wdog: MISS pid=4337684 budget=300 ms detect_latency=4417 us
+wdog: DEPARTED pid=4337684 (close path; was in good standing)
+wdog: REGISTER pid=4374548 budget=300 ms
+wdog: MISS pid=4374548 budget=300 ms detect_latency=3536 us
+wdog: DEPARTED pid=4374548 (close path; was in good standing)
+wdog: REGISTER pid=4411412 budget=300 ms
+wdog: MISS pid=4411412 budget=300 ms detect_latency=502 us
+wdog: DEPARTED pid=4411412 (close path; was in good standing)
+wdog: REGISTER pid=4448276 budget=300 ms
+wdog: MISS pid=4448276 budget=300 ms detect_latency=924 us
+wdog: DEPARTED pid=4448276 (close path; was in good standing)

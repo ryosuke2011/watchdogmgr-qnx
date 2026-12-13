@@ -1,0 +1,5 @@
+
+vitals-mon: listening (cycles_per_sec=1496214527)
+vitals-mon-wdog: supervising via /dev/wdog budget=500 ms
+vitals-mon: HIST <50us=0 <100us=0 <250us=162 <500us=33 <1ms=4 <2ms=1 <5ms=0 >=5ms=0
+vitals-mon: FINAL samples=5000 beats=22 bpm=72.1 lat_mean=227497 ns lat_max=1546161 ns alarm=0 asys_events=0 leadoff_events=0 sb_beats=0

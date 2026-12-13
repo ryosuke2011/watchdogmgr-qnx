@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WatchdogMgr — Evidence Index</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;margin:0;background:#0f172a;color:#e2e8f0;line-height:1.55}
+header{padding:28px 20px 8px;background:#1e293b}
+main{max-width:1020px;margin:auto;padding:20px}
+h1{margin:0 0 6px;font-size:28px}
+h2{margin-top:34px;font-size:20px}
+.sub{color:#94a3b8;margin:0 0 10px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#020617;padding:1px 5px;border-radius:4px;font-size:.92em;word-break:break-all}
+pre{background:#020617;padding:12px;border-radius:8px;overflow:auto}
+a{color:#38bdf8}
+.card{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:16px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.grid .card{margin:0}
+.big{font-size:22px;font-weight:700}
+.pass{color:#4ade80}.fail{color:#f87171}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{border:1px solid #334155;padding:8px;text-align:left;vertical-align:top}
+th{background:#334155}
+footer{padding:20px;color:#94a3b8;font-size:13px;max-width:1020px;margin:auto}
+.tag{display:inline-block;border:1px solid #475569;border-radius:999px;padding:0 9px;font-size:12px;color:#cbd5e1;margin-right:6px}
+</style>
+</head>
+<body>
+<header>
+<main style="padding:0">
+<h1>WatchdogMgr — Evidence Index</h1>
+<p class="sub">Deadline supervision as a QNX 8.0 resource manager: a client registers a
+budget, feeds once per completed work cycle, and the manager records a miss the first
+tick after a deadline passes — and accounts for every departure, clean or killed.
+This page indexes what has actually been measured, and where the raw logs live.</p>
+<p>
+<a href="https://github.com/ryosuke2011/watchdogmgr-qnx/blob/main/RESULTS.md"><strong>Full results (RESULTS.md)</strong></a> ·
+<a href="https://github.com/ryosuke2011/watchdogmgr-qnx/blob/main/README.md">README</a> ·
+<a href="https://github.com/ryosuke2011/watchdogmgr-qnx/blob/main/forge-report/report.html">Forge guest report</a>
+</p>
+</main>
+</header>
+<main>
+
+<h2>The headline, in results</h2>
+<div class="grid">
+<div class="card"><strong>Forge guest gate</strong><br><span class="big pass">PASS 10/10</span><br>scripted clients, 64-client swarm, 180 s chaos soak — one command, guest-verified</div>
+<div class="card"><strong>Chaos reconciliation</strong><br><span class="big pass">0 missed · 0 false · 0 duplicates</span><br>1,024 spawns across two 600 s soaks, reconciled pid-by-pid against driver ground truth</div>
+<div class="card"><strong>Scale</strong><br><span class="big pass">256 clients</span><br>expected misses exactly: 32/48/64 at 128/192/256, every departure accounted</div>
+<div class="card"><strong>1,800 s soak</strong><br><span class="big pass">725 / 725 hangers detected</span><br>2,048 spawns; 3 false detections, counted and explained in RESULTS.md, not hidden</div>
+<div class="card"><strong>Real workload: PulseGuard monitor</strong><br><span class="big pass">PASS 8/8 checks</span><br>the patient-monitor core of a separate entry, supervised per processed ECG batch (2026-12-14)</div>
+<div class="card"><strong>Detection latency</strong><br><span class="big pass">p50 ≈ 1.4–3 ms</span><br>bounded by the 5 ms manager tick across every rig, including 256-client swarms</div>
+</div>
+
+<h2>Now supervising a real workload</h2>
+<section class="card">
+<p>On 2026-12-14 the manager supervised the patient-monitor core of
+<a href="https://github.com/ryosuke2011/pulseguard-qnx">PulseGuard</a> — a separate
+submission in the same hackathon, by the same author. This is a cross-project
+integration demonstration, <strong>not external adoption</strong>, and it is labelled
+that way everywhere it is described.</p>
+<table>
+<tr><th>Phase</th><th>Scenario</th><th>Observed</th></tr>
+<tr><td>A</td><td>Healthy monitor, 20 s at 72 BPM, 500 ms budget, one feed per processed ECG batch</td><td>200 batches → 200 feeds, <strong>0 misses</strong>; monitor's own FINAL line: 5,000 samples, bpm=72.1, alarm=0</td></tr>
+<tr><td>B</td><td>10 trials, 1,200 ms processing stall injected mid-run, 300 ms budget</td><td><strong>exactly 10 misses</strong>, one per trial; detection latency p50 1,427 µs, max 4,417 µs; all 10 monitors recovered and finished</td></tr>
+<tr><td>C</td><td>Monitor killed with <code>kill -9</code> mid-run</td><td>departure accounted via the OCB close path, 0 misses before the kill</td></tr>
+<tr><td>D</td><td>Control: the unmodified monitor, no supervision</td><td>manager records nothing (registered=0 feeds=0 misses=0) — supervision is opt-in, events are never invented</td></tr>
+</table>
+<p>The supervised binary is PulseGuard's <code>vitals_mon.c</code> plus one marked
+shim block (open, REGISTER, write per batch); deleting the shim restores the
+PulseGuard file byte-for-byte. The first attempt is also on record: starting the
+monitor before its data source produced one startup miss per run — the manager
+was right, and the fix (start the generator first) is documented in RESULTS.md.</p>
+<p>Raw evidence:
+<a href="https://github.com/ryosuke2011/watchdogmgr-qnx/blob/main/verification/pulseguard-integration-2026-12-14.out">run transcript</a> ·
+<a href="https://github.com/ryosuke2011/watchdogmgr-qnx/blob/main/verification/pulseguard-integration-2026-12-14-pgB-wdog.log">phase B manager log</a> ·
+<a href="https://github.com/ryosuke2011/watchdogmgr-qnx/blob/main/tests/run_pulseguard_integration.sh">guest script</a> ·
+<a href="https://github.com/ryosuke2011/watchdogmgr-qnx/blob/main/examples/vitals_mon_wdog.c">supervised monitor source</a></p>
+</section>
+
+<h2>Every claim, one click away</h2>
+<section class="card">
+<table>
+<tr><th>Claim</th><th>Raw artifact</th></tr>
+<tr><td>Phase 1–3 scripted / swarm 32 / chaos 120 s</td><td><a href="https://github.com/ryosuke2011/watchdogmgr-qnx/blob/main/forge-report/report.json">forge-report/report.json</a></td></tr>
+<tr><td>Extended soaks, 2 × 600 s, 1,024 spawns</td><td><a href="https://github.com/ryosuke2011/watchdogmgr-qnx/blob/main/verification/soak-results.json">verification/soak-results.json</a> + soak-*-wdog.log</td></tr>
+<tr><td>Self-supervising telemetry service, phases A–D</td><td><a href="https://github.com/ryosuke2011/watchdogmgr-qnx/blob/main/verification/integration-2026-12-13.out">verification/integration-2026-12-13.out</a></td></tr>
+<tr><td>Swarm 128/192/256 + 1,800 s soak</td><td><a href="https://github.com/ryosuke2011/watchdogmgr-qnx/blob/main/verification/scale-results.json">verification/scale-results.json</a> + scale-*-wdog.log</td></tr>
+<tr><td>PulseGuard integration (2026-12-14)</td><td><a href="https://github.com/ryosuke2011/watchdogmgr-qnx/blob/main/verification/pulseguard-integration-2026-12-14.out">verification/pulseguard-integration-2026-12-14.out</a></td></tr>
+</table>
+</section>
+
+<h2>How to check any of this yourself</h2>
+<section class="card">
+<p>The miss events of any soak are the <code>wdog: MISS pid=...</code> lines in its
+manager log (<code>grep -c "MISS pid="</code>); the ground truth is the
+<code>FATE</code> lines in the matching driver output; <code>tests/run_soak.py</code>
+and <code>tests/run_scale.py</code> are the exact reconciliation code. The
+PulseGuard run reproduces with <code>tests/run_pulseguard.py</code> on the host and
+<code>tests/run_pulseguard_integration.sh</code> in the guest.</p>
+</section>
+
+<h2>Stated plainly</h2>
+<section class="card">
+<p><span class="tag">QEMU guest only</span><span class="tag">no external adoption</span><span class="tag">detection, not restart</span></p>
+<p>Everything above was measured in a 2-vCPU QEMU guest, not on QNX hardware.
+The manager detects deadline misses and accounts for departures; it does not
+restart clients — recovery policy belongs to the system integrator. The 1,800 s
+soak's 3 false detections are recorded as false in RESULTS.md, with the mechanism
+(200 ms-budget clients stalled by guest scheduling) explained, not excused.</p>
+</section>
+
+</main>
+<footer>Data sources: the committed <code>verification/</code> logs and
+<code>forge-report/</code> of this repository; every number on this page appears in
+<code>RESULTS.md</code> with its raw artifact named beside it. This page lives in the
+repository at <code>evidence/index.html</code>; it becomes publicly reachable once the
+repository is pushed and GitHub Pages is enabled for it.</footer>
+</body>
+</html>

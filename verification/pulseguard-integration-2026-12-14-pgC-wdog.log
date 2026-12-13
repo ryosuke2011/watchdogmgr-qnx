@@ -1,0 +1,4 @@
+
+wdog: supervising at /dev/wdog (tick 5 ms)
+wdog: REGISTER pid=4599828 budget=500 ms
+wdog: DEPARTED pid=4599828 (close path; was in good standing)

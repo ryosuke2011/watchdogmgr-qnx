@@ -1,0 +1,3 @@
+
+ecg-gen: ground truth 72 BPM, 20s, scenario=normal seed=12345 noise=0.010 wander=0.000 hum=0.000 muscle=0.000
+ecg-gen: done (200 batches) beats_emitted=23 beats_countable=21

@@ -1,0 +1,5 @@
+
+wdog: supervising at /dev/wdog (tick 5 ms)
+wdog: REGISTER pid=2899987 budget=500 ms
+wdog: MISS pid=2899987 budget=500 ms detect_latency=3508 us
+wdog: DEPARTED pid=2899987 (close path; was in good standing)
